@@ -1,2 +1,2 @@
 - issue with rebuilding dependencies
-- cray-libsci is not comptatible with PGI 20.1.1 on Daint
+- remove unused packages from Spack config on Daint for less maintenance
