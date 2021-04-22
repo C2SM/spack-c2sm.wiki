@@ -1,2 +1,3 @@
+- issue with spack load
 - issue with rebuilding dependencies
 - remove unused packages from Spack config on Daint for less maintenance
