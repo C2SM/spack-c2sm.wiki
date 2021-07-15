@@ -1,3 +1,5 @@
+
+
 # 2021.07.15
 - Spack and ICON 
  * only support ICON on tsa with spack, plan is to use it also for daint
@@ -17,10 +19,100 @@
 - cosmo serialization : it works, can generate data : need to add slurm argument. Go for it.
 - building ICON on tsa with Spack : we can merge
 
-# 2021.04.24
+# 2021.06.17
+* Admin rights
+Give admin to Jonas.
+Always change with PR.
+If not affecting production, just any review
+If affecting MCH production Carlos or Xavier should review
+* Migration to C2SM organization : Monday 21.6, spack-c2sm
+Xavier: check implication or rename move if possible to have limited impact on the user in a first step.
+* COSMO spack, dycore testing
+Dycore is not tested on daint. Serial is not working on daint.
+All plan use either installcosmo or devbuildcosmo. 
+
+# 2021.06.03
+* Daint plan
+* Migration to C2SM
+   - Move to C2SM can be started
+* COSMO Jenkins not working
+
+* Serialization is broken
+* Discussion of bugfix for installcosmo/devbuildcosmo
+  - Run testsuite on Jenkins, with Spack branch
+* Admin instance, normal instance
+  - Admin instance for Jenkins user, installing into project -> installpath is set to project
+  - Put documentation on IO-pages,
+  - project is not writable on project, therefore testsuite could not run in admin-instance
+
+# 2021.04.22
+
+* spack load with cosmo issue and cosmo performance benchmarks
+  spack load is not very reliable. Workaround is to serialize the environment in a bash script from python and load it when calling.
+  xavier will try using directly a hash (we dont know that will change the behaviour).
+  For now we go with workaround. Create a spack command that writes down the env. 
+* update of spack version
+  two files (indices, and something else) that should go in the cache (and not the instance). Spack moved them into the misc of the cache.
+
+* cosmo and dependency problems
+  Giacomo got reviews from Carlos & Ben. Adding to the original idea the functionality to use spack.yaml format. Suggestion was also to change order of precedence to put the user version before the yaml. For the rest of comments, we can keep it as it is and improve it later.
+
+* spack config of daint (maintain and remove unnecessary modules)
+  what can I delete ? try for now to extend what Victor provide, if that does not work Jonas will remove options. 
+
+* spack on dom
+  we have a config script that works. We need to add a new host in jenkins for the spack instance. Jonas will add it to jenkins to spack_daily and spack_monthly. Jonas will maintain dom & daint.
+
+* proposal for new documentation
+  Jonas asking for feedback on the doc structure. We will have a look it
+
+# 2021.04.03
+* cosmo dependencies
+use the internal spack yaml format from Giacomo
+for the rest : use Carlos PR proposal
+spack yaml configuration will be in the package.
+unified devbuildcosmo and installcosmo to use the yaml spec for the default dependencies (eccodes, claw)
+Note this will change the behaviour spack install cosmo - need to inform user to use installcosmo - if possible protect it with an error
+Implementation timeline : 
+Giacomo will add spack yaml to Carlos PR.
+* new task : add autodiscovery to the package we own
+* doc page : merge after Jonas try to fix the typo
+* review other issues
+Next meeting : 22.04.2021 13:30
+
+
+# 2021.03.24
 * cray-libsci not compatible with pgi 20.1.1. We create an issue to investigate, we dont know yet where the problem is coming from.
 * build dependencies with spack: we take one more week to investigate and decide.
 * dom: work in progress. Jonas is working with CSCS to provide help and support for maintaining Dom
+
+# 2021.03.18
+
+- Aim of the spack team, how do we work  
+  * Share knowledge about spack and discuss issues  
+  * Take design choices, and improve the implementation, architecture  
+  * Make sure we don't grow spack organically
+  * Define priorities
+  * Regular meeting (every 2 weeks at the start), put point in the agenda ahead of time if possible - open to any user
+  * Need a coordinator : Xavier ( 3 month )
+  * Improve documentation
+  * Error can be reported on spack slack channels
+  * Issues should be open in the repo, priority will be managed with the project
+- need a licence : MIT
+- Collect documentation for spack
+  * Currently : C2SM wiki - MeteoSwiss APN devops - in spack MCH
+  * => Use github documentation page + Readme / without hand compilation : Carlos
+- where do we put the repo
+  * move to MeteoSwiss : spack-XX or C2SM : spack-c2sm / C2SM org . Jonas will investigate.
+- Cosmo releases
+  * short term solution  : create cosmo-c2sm package
+  * create an issue, look for the best spack way : https://github.com/MeteoSwiss-APN/spack-mch/issues/180
+  * all : test and discuss the branch. 
+  * note : the dycore problem will be the same with ICON - good solution required.
+  * we could contribute to spack
+- spack on dom
+  * go for it, try to involve cscs in the maintenance of the system.
+
 
 # 2021.02.11
 * Intro
