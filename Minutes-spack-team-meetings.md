@@ -1,4 +1,7 @@
-
+# 2021.09.09
+- Spack upgrade : still waiting for new release with bug fix
+- gcc is now default
+- spack monthly triggers now spack daily (to avoid having no instance on a system)
 
 # 2021.07.15
 - Spack and ICON 
