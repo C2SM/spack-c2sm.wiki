@@ -1,3 +1,10 @@
+# 2021.09.30
+
+- Design testing:
+Using jenkins file (see slides Dominic). We go for this design. Spack dev should review the test list.
+- Spack workflow, to load env , etc : try to merge doc from MCH and C2Sm regarindg spack usage. Suggestion use spack load before submitting the slurm script
+
+
 # 2021.09.09
 - Spack upgrade : still waiting for new release with bug fix
 - gcc is now default
