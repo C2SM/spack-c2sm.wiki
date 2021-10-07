@@ -1,3 +1,15 @@
+# 2021.10.07
+- Security Update issue
+Tsa update : change java path. Even small security update need to be tested. Need to run spack monthly when there is a security update.
+- Need to have an option for the spack PR and spack Test to not use the upstream
+- Spack monthly : no more backup
+- What about import in package : use explicit list
+- Spack update: new release, not tested yet
+- Spack for ICON : config wrapper ready for spack on daint. Further plan to make it more configurable.
+- New time for meeting : Tuesday 13:30
+
+
+
 # 2021.09.30
 
 - Design testing:
