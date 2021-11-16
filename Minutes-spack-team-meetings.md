@@ -1,3 +1,21 @@
+#2021.11.16
+- Review, PR, add Dominic to all review - 
+- PR testing almost ready : move ahead, merge and communicate 
+- dependency issues on daint / ICON / buildbot
+  * On daint buildbot always rebuild claw, eccodes, serialbox, ...
+  * Elsa introduced architecture, but did not solve the issue
+  * force people not to rebuild anything
+  * add the -i in the icon build documentation
+  * long run implement --ignore-dependencies in devbuildcosmo
+- pep8 formating : Dominic will review and merge if ok
+- cosmo-eccodes-ressouce: we can make it public, Xavier will do it
+- new spack version : 
+   * version 0.17 working but only with the old concretizer . Issue with dependecies taking the wrong compiler, take the gcc for mpi.
+   * need to create a clean PR for this only
+   * run the new testing before merge, wait a week to let . Need to test the release pipeline.
+- do we need a devbuildicon ?
+
+
 # 2021.10.07
 - Security Update issue
 Tsa update : change java path. Even small security update need to be tested. Need to run spack monthly when there is a security update.
