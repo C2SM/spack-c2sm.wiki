@@ -12,7 +12,7 @@
 - new spack version : 
    * version 0.17 working but only with the old concretizer . Issue with dependecies taking the wrong compiler, take the gcc for mpi.
    * need to create a clean PR for this only
-   * run the new testing before merge, wait a week to let . Need to test the release pipeline.
+   * run the new testing before merge, wait a week to integrate more tests. Need to test the release pipeline.
 - do we need a devbuildicon ?
 
 
