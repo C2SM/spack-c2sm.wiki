@@ -1,3 +1,10 @@
+# 2021.11.30
+Agenda:
+- Are we lacking a communication channel with all users?
+- Consistent naming for packages with several git-repos [#339](https://github.com/C2SM/spack-c2sm/pull/339)
+- Spack v0.17.0 [#317](https://github.com/C2SM/spack-c2sm/pull/317)
+- Should we add `--test=root` to all install tests?
+
 # 2021.11.16
 - Review, PR, add Dominic to all review - 
 - PR testing almost ready : move ahead, merge and communicate 
