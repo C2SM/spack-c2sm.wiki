@@ -3,7 +3,9 @@ Agenda:
 - Are we lacking a communication channel with all users?
 - Consistent naming for packages with several git-repos [#339](https://github.com/C2SM/spack-c2sm/pull/339)
 - Spack v0.17.0 [#317](https://github.com/C2SM/spack-c2sm/pull/317)
-- Should we add `--test=root` to all install tests?
+- Should we add `--test=root` to all install tests? [#331](https://github.com/C2SM/spack-c2sm/issues/331)
+- Eccodes is only used implicit. Thus we test it only implicitly. Right? [#332](https://github.com/C2SM/spack-c2sm/issues/332)
+
 
 # 2021.11.16
 - Review, PR, add Dominic to all review - 
