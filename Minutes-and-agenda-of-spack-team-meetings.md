@@ -1,10 +1,21 @@
 # 2021.11.30
-Agenda:
+Minutes:
+- Icon spack
+  * The new claw driver is causing problems. There are two wrappers and buildbot is using both. PGI is the currently used one. Cosmo doesn't use claw on daint, because claw is not maintained. (Xavier and Elsa will investigate offline)
+- Failing cosmo plan on daint
+  * cray libc is not compatible with pgi.
+- More Jenkins workers? (re-discuss in 2 weeks)
+  * CSCS asked us to lower to 6.
 - Are we lacking a communication channel with all users?
-  * Spack v0.17.0 (clean all installs) [#317](https://github.com/C2SM/spack-c2sm/pull/317)
+  * Spack v0.17.0 (clean all installs and caches) [#317](https://github.com/C2SM/spack-c2sm/pull/317)
   * Consistent naming for packages with several git-repos (migration) [#339](https://github.com/C2SM/spack-c2sm/pull/339)
+  * There is a mailing list at C2SM that reaches technical persons. There's a slack at C2SM where everyone is in except EMPA.
+  * To inform users we will post on MCH slack and use the mailing list of C2SM.
 - Should we add `--test=root` to all install tests? [#331](https://github.com/C2SM/spack-c2sm/issues/331)
+  * is maybe different in v0.17.0
+  * only put it where it fits not everywhere. cosmo + int2lm atm.
 - Eccodes is only used implicit. We should therefore only test it implicitly, right? [#332](https://github.com/C2SM/spack-c2sm/issues/332)
+  * serialbox and claw has a similar behavior, but it's our software.
 
 
 # 2021.11.16
