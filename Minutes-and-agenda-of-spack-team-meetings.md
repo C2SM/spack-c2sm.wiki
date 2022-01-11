@@ -1,3 +1,28 @@
+# 2022.01.25
+Agenda:
+# 2022.01.11
+Minutes:
+- Slack channels for users to find help
+  * C2SM people ask for help through email support at c2sm
+  * There's a spack channel in ICON-GPU workspace (Jonas, Elasa and Xavier monitor this)
+  * If local support can't fix, or problem is big, we shall put it in a GitHub issues. We shall propagate issues to other channels when we think it's worth it.
+- sort out jenkins plans (to prevent race conditions)
+  * We observed weird behavior, probably related to race conditions. Plans turn red in the night and green after restart. In the middle of a compilation files are not found.
+  * There's an option for plans to wait on other plans.
+  * Elsa recalls there's a plug-in for a graphical overview. She'll search for it and report in the #slack. (#374)
+  * Dominic opens an issue in spack-c2sm to report all issues with jenkins plans we think happen because of race conditions, so we have an overview of the impact they cause. (#375)
+- Resumé of last update
+  * C2SM and APNC users had a good experience in general
+  * Jonas set up an isolated spack instance so they were able to run through the night.
+  * There's a jenkins plan to install all the dependencies to the admin spack instance and the build-bot was installing without creating dependencies, so it failed.
+- New nvhpc compilers + icon, status
+  * "introduce new, move users, (eventually remove old)" should work.
+  * Elsa is working on it.
+- PR "ADD: terra-standalone package #155" is over a year old
+  * Xavier will ping Jean-Marie about it.
+- PR "remove osm #308" is getting old
+  * Dominic will ping Carlos about it.
+
 # 2021.11.30
 Minutes:
 - Icon spack
