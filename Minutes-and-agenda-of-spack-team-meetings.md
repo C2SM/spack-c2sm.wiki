@@ -1,5 +1,8 @@
 # 2022.01.25
 Agenda:
+Should we bundle these?
+- FIX: v0.17.0 to v0.17.1 [#377](https://github.com/C2SM/spack-c2sm/pull/377)
+- Version detection [#371](https://github.com/C2SM/spack-c2sm/pull/371)
 # 2022.01.11
 Minutes:
 - Slack channels for users to find help
