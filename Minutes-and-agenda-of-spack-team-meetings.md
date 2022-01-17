@@ -1,7 +1,8 @@
 # 2022.01.25
 Agenda:
 
-* FIX: v0.17.0 to v0.17.1 [#377](https://github.com/C2SM/spack-c2sm/pull/377)
+* PR [#377](https://github.com/C2SM/spack-c2sm/pull/377) FIX: v0.17.0 to v0.17.1
+  * [Release notes](https://github.com/spack/spack/releases/tag/v0.17.1)
 * Version detection [#371](https://github.com/C2SM/spack-c2sm/pull/371) (Users need to adapt `spack installcosmo cosmo@` `apn_` `5.08.mch.1.0.p3%pgi cosmo_target=cpu ~cppdycore`)
 # 2022.01.11
 Minutes:
