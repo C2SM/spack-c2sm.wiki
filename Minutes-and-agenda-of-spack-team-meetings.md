@@ -1,9 +1,23 @@
-# 2022.01.25
+# 2022.02.08
 Agenda:
 
+
+# 2022.01.25
+Minutes:
 * PR [#377](https://github.com/C2SM/spack-c2sm/pull/377) FIX: v0.17.0 to v0.17.1
   * [Release notes](https://github.com/spack/spack/releases/tag/v0.17.1)
+  * Let's postpone it to next meeting!
 * Version detection [#371](https://github.com/C2SM/spack-c2sm/pull/371) (Users need to adapt `spack installcosmo cosmo@` `apn_` `5.08.mch.1.0.p3%pgi cosmo_target=cpu ~cppdycore`)
+  * Add comments on that in the package descriptions! (Dominic)
+* Documentation rendering
+  * Ask Carlos if he puts in a veto!
+  * Merge it!
+* Update to Clingo
+  * We run into a known problem of Clingo. Spack devs are working on it. So we can just wait.
+  * #364 should also solve this problem.
+* Should we use spack develop environement instead of spack dev-build? #364
+  * Maybe, but for us it's not urgent.
+
 # 2022.01.11
 Minutes:
 - Slack channels for users to find help
