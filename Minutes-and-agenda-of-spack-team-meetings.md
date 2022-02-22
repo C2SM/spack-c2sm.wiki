@@ -1,6 +1,20 @@
 # 2022.02.08
-Agenda:
-
+Minutes:
+* Daint upgrade
+  * The root problem was in the modules. Prg-env nvidia is incomplete. A library runpath points to inexisting. Fixing it will involve cray.
+  * We need a ticket to make information public, also for Will to read up.
+  * runpath has priority over rpath
+  * The ticket that requested configs from CSCS was answered in Feb.
+  * Status Quo
+    * pgi 21.3 is correct and used for icon
+    * pgi 21.5 is broken but works for cosmo
+* Responsibilities:
+  * C2SM takes care of Daint.
+  * MCH takes care of Tsa, and later Alps and Cosmo on Alps.
+  * Who tests Icon on Dom?
+  * We need a meeting with Carlos, Xavier and Will for this. Carlos will start this and figure out who's responsible for what and negotiate enough time to test ahead for upgrades.
+* Spack testing:
+  * Dominic will figure out a way how to test the workflow with "spack load"
 
 # 2022.01.25
 Minutes:
