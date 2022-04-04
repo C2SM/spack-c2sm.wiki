@@ -1,3 +1,27 @@
+# 2022.04.05
+### Past
+* Bugfix: cosmo tests didn't run with cppdycore
+  * cause: Python arg/list problem
+* Add and Revert "Removes 'CSCS_APPS_PATH'"
+  * cause: Icon PR-test deactivated on Tsa
+* Srun one level down
+  * level in the call stack
+  * launch jenkins [--upstream] [--exclusive] **[--tsa] [--daint]** ...
+  * archiveArtifacts artifacts: '*.log', allowEmptyArchive: true
+* Adds cosmo dycore tests
+  * self.Srun('spack install cosmo-dycore ...')
+  * self.Run('spack install --test=root cosmo-dycore ...')
+* Adds more icon tests
+  * 'spack install icon@nwp ...' cpu+gpu Tsa+Daint
+  * 'spack **-i** dev-build ...' cpu+gpu Tsa+Daint
+### Present
+* Icon dev-build **-i** in the Quick Start
+  * prevents us from wasting compute resources, but offloads testing the cache to the users
+  * Dominic proposes to have a machine check for the cache and then remove the -i from the Quick Start.
+  * If the cache is missing we are informed asap and the users can continue to work, slower though.
+* Add 'srun' for Daint
+  * prepend 'spack fetch' to every test
+  * Is it worth it?
 # 2022.02.08
 Minutes:
 * Daint upgrade
