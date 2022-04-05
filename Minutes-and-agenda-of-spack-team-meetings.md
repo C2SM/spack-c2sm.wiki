@@ -19,12 +19,22 @@
   * prevents us from wasting compute resources, but offloads testing the cache to the users
   * Dominic proposes to have a machine check for the cache and then remove the -i from the Quick Start.
   * If the cache is missing we are informed asap and the users can continue to work, slower though.
+  * Postponed to next meeting with Xavier and Elsa.
 * Add 'srun' for Daint
   * prepend 'spack fetch' to every test
   * Is it worth it?
+  * Dominic discusses this with CSCS. (Don't use login nodes to compile and don't use git on compute nodes, doesn't work)
 * jasper linking for int2lm and cosmo
-  * why isnt jasper a dep, but we link against ljasper
+  * why isn't jasper a dep, but we link against ljasper
   * linking problems in container
+  * Jonas is going to play around with static linking and linker options.
+* How does MCH plan to test icon exclaim?
+  * MCH plans to have a GitHub mirror of icon-NWP
+  * Once this is done, MCH is going to add a Jenkins plan for it
+  * The prob-test is the test suite
+  * This needs a meeting with Jonas, Michael, David, Will, Carlos, Xavier, Mauro, CSCS. (Carlos will start that)
+* Failing dev-build of cosmo
+  * Dominic will review, Xavier will estimate.
 # 2022.02.08
 Minutes:
 * Daint upgrade
