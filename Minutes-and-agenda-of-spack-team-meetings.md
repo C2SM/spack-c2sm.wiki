@@ -22,6 +22,9 @@
 * Add 'srun' for Daint
   * prepend 'spack fetch' to every test
   * Is it worth it?
+* jasper linking for int2lm and cosmo
+  * why isnt jasper a dep, but we link against ljasper
+  * linking problems in container
 # 2022.02.08
 Minutes:
 * Daint upgrade
