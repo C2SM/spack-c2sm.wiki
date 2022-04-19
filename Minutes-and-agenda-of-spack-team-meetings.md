@@ -1,3 +1,11 @@
+# 2022.04.19
+Minutes:
+* Update Dom testing
+  * key things remain manually (config yaml file containing cuda compiler and cmake%GCC)
+  * update in spack is comming in soon
+* Srun on Daint
+  * Dominic has on it's todo list to ask CSCS how we should do CI/CD on compute nodes if there's no git on them.
+* Muttler and Manali are the vClusters on Alps, we need to manage how close they are to one another.
 # 2022.04.05
 ### Past
 * Bugfix: cosmo tests didn't run with cppdycore
