@@ -1,3 +1,19 @@
+# 2022.05.03
+Minutes:
+* Serialbox
+  * Packages have hard-coded compilers. This was needed for a shortcoming of spack. Environments should solve this.
+  * This is incompatible with automatically detecting stuff on Dom.
+  * We have a PR that makes it work with nvhpc, not on Tsa where there is pgi.
+  * Icon, Cosmo and Dycore depend on Serialbox.
+  * Jonas will prepare something that can be tested on Tsa. Pgi compilation of Serialbox on Tsa.
+* Icon status on spack
+  * +dace and +rttov are already a PR
+* Srun on Daint
+  * postponed
+* Upcoming Daint upgrade
+  * We need a dedicated meeting for the problem with Serialbox
+  * We need a meeting shortly before and after the upgrade
+
 # 2022.04.19
 Minutes:
 * Update Dom testing
