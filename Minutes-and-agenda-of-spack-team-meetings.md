@@ -1,3 +1,10 @@
+# 2022.05.31
+Minutes:
+* Icon + Spack
+  * if --ignore-dependencies fails, send mail and recompile without --ignore-dependencies
+* Piz Daint upgrade
+  * Well done, Jonas!
+
 # 2022.05.03
 Minutes:
 * Serialbox
