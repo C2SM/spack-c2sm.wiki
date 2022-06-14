@@ -1,3 +1,14 @@
+# 2022.06.14
+* Binary mirror
+  * Dominic is setting up a prototype
+* Serialbox
+  * According to Hannes Serialbox can be compiled with gcc and with nvhpc
+  * For now we decided to compile everything with one compiler to mitigate the problem
+  * Making the Fortran unit tests run a different problem
+  * We should loop Serialbox through Hannes
+* Issues
+  * Done
+
 # 2022.05.31
 Minutes:
 * Icon + Spack
