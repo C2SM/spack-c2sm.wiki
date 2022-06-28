@@ -1,3 +1,10 @@
+# 2022.06.28
+* Parallel PR tests
+  * When testing spack PRs in parallel (mostly on Daint), we get "Error: Timed out waiting for a write lock.". We suspect this has something to do with [`db_lock_timeout: 20` in config.yaml](https://github.com/C2SM/spack-c2sm/blob/5a5339fce649c65d0ab2fd5904840331eb159440/sysconfigs/daint/config.yaml#L15). We try to set it to default, 120. If this doesn't help, Jonas implemented an approach to randomly delay tests. It surely helps.
+* Spack tests
+  * There's `spack test run <spec>` which would run tests on installed packages. We could do this for cosmo by caching the files needed for testing, namely "repo/test" and "repo/ACC/test". The caching mechanism is from spack itself. Dominic is doing a short test with this, it should be rather simple to implement.
+* Binary mirror
+  * No noteworthy progress yet.
 # 2022.06.14
 * Binary mirror
   * Dominic is setting up a prototype
