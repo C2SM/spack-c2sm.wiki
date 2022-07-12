@@ -6,7 +6,7 @@
   * Weekly plan collects configs on Dom and pushes to a branch. Then manual merge happens.
   * spack jenkins plan runs on Dom, concats the yamls, runs tests for icon, cosmo, int2lm, and upon success pushes to branch.
   * #494 would make merging to master automatic.
-  * We decided to merge by hand, to keep the safety of a human in place. Every thing else can be automatized, like creating the PR.
+  * We decided to merge by hand, to keep the safety of a human in place. Everything else can be automatized, like creating the PR.
 * Serialbox' new package was merged #486
   * The new version is now very close to the official package
 * Documentation for icon
