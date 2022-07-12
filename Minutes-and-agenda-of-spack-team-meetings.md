@@ -1,3 +1,20 @@
+# 2022.07.12
+* Update from discussion with CSCS about Balfrin/Tasna
+  * CSCS will provide software stacks via spack, either with a spack upstream or a config file
+  * We're designing ways to work with binary mirrors and environments
+* Automated merge #494
+  * Weekly plan collects configs on Dom and pushes to a branch. Then manual merge happens.
+  * spack jenkins plan runs on Dom, concats the yamls, runs tests for icon, cosmo, int2lm, and upon success pushes to branch.
+  * #494 would make merging to master automatic.
+  * We decided to merge by hand, to keep the safety of a human in place. Every thing else can be automatized, like creating the PR.
+* Serialbox' new package was merged #486
+  * The new version is now very close to the official package
+* Documentation for icon
+  * Xavier updating icon-cscs to icon-nwp, and also the tests in test_spack.py
+* Spack environments
+  * To keep users from getting updates of underlying packages they should start using environments.
+  * We're going to introduce one into ICON and collaborate with Jonas to test it.
+  * The new workflow could be introduced with a Daint upgrade. Possibly the one in September.
 # 2022.06.28
 * Parallel PR tests
   * When testing spack PRs in parallel (mostly on Daint), we get "Error: Timed out waiting for a write lock.". We suspect this has something to do with [`db_lock_timeout: 20` in config.yaml](https://github.com/C2SM/spack-c2sm/blob/5a5339fce649c65d0ab2fd5904840331eb159440/sysconfigs/daint/config.yaml#L15). We try to set it to default, 120. If this doesn't help, Jonas implemented an approach to randomly delay tests. It surely helps.
