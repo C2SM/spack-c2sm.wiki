@@ -1,3 +1,5 @@
+# 2022.08.22
+* [Switches address scheme to 'ssh://'. #526](https://github.com/C2SM/spack-c2sm/pull/526)
 # 2022.07.12
 * Update from discussion with CSCS about Balfrin/Tasna
   * CSCS will provide software stacks via spack, either with a spack upstream or a config file
