@@ -4,6 +4,7 @@ Participants:
   * It's slow. `launch jenkins all` takes over 4h
   * Write lock time outs are annoying! [#512](https://github.com/C2SM/spack-c2sm/issues/512)
   * It's got room for parallelization [#533](https://github.com/C2SM/spack-c2sm/issues/533)
+* Quick overview about icon testing
 
 # 2022.08.22
 Participants: Xavier, Dominic
