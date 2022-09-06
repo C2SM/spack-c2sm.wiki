@@ -7,7 +7,7 @@ Participants: Carlos, Jonas, Dominic
   * Ideas:
     * Put Jenkins instance and installs into user/local folder, not scratch (Dominic looks up how it's working atm)
     * Ask CSCS for help (Buildah uses this https://user.cscs.ch/tools/containers/buildah/. Jonas opens ticket)
-    * Increase timeout threshold (Dominic creates PR experiment. This is only a temporary solution!)
+    * Increase timeout threshold (Dominic creates PR experiment. Should this work, it's only a temporary fix!)
 * Quick overview about icon testing
   * There's a test script in icon-exclaim now. Jonas will pass that info to icon-nwp, so they may reuse it.
 * Spack monthly will be run on 7th September.
