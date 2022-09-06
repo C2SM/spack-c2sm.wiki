@@ -1,10 +1,16 @@
 # 2022.09.06
-Participants:
+Participants: Carlos, Jonas, Dominic
 * PR testing
   * It's slow. `launch jenkins all` takes over 4h
-  * Write lock time outs are annoying! [#512](https://github.com/C2SM/spack-c2sm/issues/512)
+  * Write lock timeouts are annoying! [#512](https://github.com/C2SM/spack-c2sm/issues/512)
   * It's got room for parallelization [#533](https://github.com/C2SM/spack-c2sm/issues/533)
+  * Ideas:
+    * Put Jenkins instance and installs into user/local folder, not scratch (Dominic looks up how it's working atm)
+    * Ask CSCS for help (Buildah uses this https://user.cscs.ch/tools/containers/buildah/. Jonas opens ticket)
+    * Increase timeout threshold (Dominic creates PR experiment. This is only a temporary solution!)
 * Quick overview about icon testing
+  * There's a test script in icon-exclaim now. Jonas will pass that info to icon-nwp, so they may reuse it.
+* Spack monthly will be run on 7th September.
 
 # 2022.08.22
 Participants: Xavier, Dominic
