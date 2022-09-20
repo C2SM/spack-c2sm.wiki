@@ -1,3 +1,6 @@
+# 2022.09.20
+* Spack v0.18
+  * finalize serialbox package
 # 2022.09.06
 Participants: Carlos, Jonas, Dominic
 * PR testing
