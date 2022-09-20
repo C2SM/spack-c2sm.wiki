@@ -1,6 +1,8 @@
 # 2022.09.20
+Participants: Jonas, Dominic
 * Spack v0.18
-  * finalize serialbox package
+  * finalize serialbox package. With spack v0.18.1 we're going to use the official serialbox package if possible. Dominic is trying out if adding and removing a c2sm-specific overload works.
+  * No news on the write lock problem from CSCS. We discussed several options to mitigate the problem. We think any of them is worth it.
 # 2022.09.06
 Participants: Carlos, Jonas, Dominic
 * PR testing
