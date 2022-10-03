@@ -1,3 +1,5 @@
+# 2022.10.4
+* Coordinate upcoming Daint upgrade
 # 2022.09.20
 Participants: Jonas, Dominic
 * Spack v0.18
