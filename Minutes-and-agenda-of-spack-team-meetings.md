@@ -1,5 +1,18 @@
 # 2022.10.4
+Participants: Carlos, Xavier, Jonas, Dominic
 * Coordinate upcoming Daint upgrade
+  * 19.Oct
+  * Dom is ready now
+  * Cosmo, Int2lm, Icontools works fine
+  * cuda toolkit module name changed. The ICON config file needs to be adapted.
+  * Jonas will introduce a patch in spack-c2sm's icon package description and a task in GH to remove the patch when we go to config-less ICON package description.
+* Compiler update on Daint
+  * Icontools has a problem with HDF5 with CCE 14
+  * We let Will test the branch. Then decide on further actions.
+* Write lock timeouts
+  * Doesn't happen so often now.
+  * We ask CSCS for a solution. Xavier is raising this in exclaim.
+
 # 2022.09.20
 Participants: Jonas, Dominic
 * Spack v0.18
