@@ -1,3 +1,17 @@
+# 2022.10.18
+Participants: Jonas, Michael, Dominic, Xavier
+* Upcoming Daint upgrade
+  * We don't expect an upgrade, but in any case we would be ready. Communication from CSCS is on short notice and conflicting.
+* nvhpc fix
+  * A Macro is missing. A Module from CSCS fixes it.
+* PR feedback
+  * PR is open. Dominic will review.
+* spack v0.18.1
+  * 1.Nov 13:30-14:30 introduction of new work flow. pros and cons. Future work. Outlook and possibilities.
+* Jenkins files
+  * All Jenkins plans should have an owner. Xavier and Jonas will inform Users about it.
+  * From Nov 18 we will start to delete Plans without owners.
+
 # 2022.10.4
 Participants: Carlos, Xavier, Jonas, Dominic
 * Coordinate upcoming Daint upgrade
