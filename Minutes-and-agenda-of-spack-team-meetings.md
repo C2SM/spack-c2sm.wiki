@@ -1,3 +1,16 @@
+# 2022.11.15
+Participants: Carlos, Michael, Dominic
+* Exclaim
+  * Abishek will join the spack team next meeting.
+  * Will tries to merge Sergey's package of ICON. We directed him to dev_v0.18.1
+* Cosmo with spack env
+  * There's progress and it looks promising so far.
+  * In the end one env for CPU and GPU should be enough and it should go into the package's repo.
+* dev_0.18.1
+  * We need to work out an upstream model for Piz Daint, only accessible for BuildBot.
+  * Dusk and dawn can be removed
+  * omni-xmod-pool, omnicompiler and xcodeml-tools need to be discussed with Xavier
+
 # 2022.10.18
 Participants: Jonas, Michael, Dominic, Xavier
 * Upcoming Daint upgrade
