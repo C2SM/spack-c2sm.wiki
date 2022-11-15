@@ -8,7 +8,7 @@ Participants: Carlos, Michael, Dominic
   * In the end one env for CPU and GPU should be enough and it should go into the package's repo.
 * dev_0.18.1
   * We need to work out an upstream model for Piz Daint, only accessible for BuildBot.
-  * Dusk and dawn can be removed
+  * ~Dusk and dawn can be removed~ (edit: This was based on a wrong assumption)
   * omni-xmod-pool, omnicompiler and xcodeml-tools need to be discussed with Xavier
 
 # 2022.10.18
