@@ -1,5 +1,8 @@
 # 2022.11.29
 * Linking error on Piz Daint with nvhpc
+* `cosmo ~eccodes` doesn't work anymore. Cosmo [`depends_on('cosmo-grib-api-definitions', when='~eccodes')`](https://github.com/C2SM/spack-c2sm/blob/master/packages/cosmo/package.py#L56), which uses [github.com/elsagermann/libgrib-api-cosmo-resources](https://github.com/C2SM/spack-c2sm/blob/master/packages/cosmo-grib-api-definitions/package.py#L33), which doesn't exist anymore. What do we do?
+  * Remove grib from cosmo and fix +eccodes, and remove cosmo-grib-api-definitions?
+
 # 2022.11.15
 Participants: Carlos, Michael, Dominic
 * Exclaim
