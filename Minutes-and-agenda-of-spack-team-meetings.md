@@ -1,3 +1,5 @@
+# 2022.11.29
+* Linking error on Piz Daint with nvhpc
 # 2022.11.15
 Participants: Carlos, Michael, Dominic
 * Exclaim
