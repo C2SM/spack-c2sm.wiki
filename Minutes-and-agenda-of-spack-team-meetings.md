@@ -5,6 +5,7 @@
   * Remove grib from cosmo and fix +eccodes, and remove cosmo-grib-api-definitions?
 * icon4py
    - missing setup.py, pyproject.toml etc.
+* blas/lapack libs for ICON package of Sergey
 
 
 # 2022.11.15
