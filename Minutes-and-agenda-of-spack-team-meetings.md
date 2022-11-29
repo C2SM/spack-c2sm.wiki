@@ -6,8 +6,10 @@
 * icon4py
    - missing setup.py, pyproject.toml etc.
 * blas/lapack libs for ICON package of Sergey
-* Why one single spack-c2sm documentation page?
-* Code formatter. spack moved to black. I suggest we follow.
+* Why one single spack-c2sm documentation page, not md-files?
+* Code formatter
+  * spack uses PEP8, black, [flake8](https://spack.readthedocs.io/en/latest/contribution_guide.html#style-tests) with [exemptions](https://github.com/spack/spack/blob/develop/.flake8). I suggest we follow.
+  * I have to force push quite a lot because of the GitHub action.
 
 
 # 2022.11.15
