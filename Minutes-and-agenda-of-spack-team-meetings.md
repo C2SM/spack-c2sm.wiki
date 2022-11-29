@@ -7,7 +7,7 @@
    - missing setup.py, pyproject.toml etc.
 * blas/lapack libs for ICON package of Sergey
 * Why one single spack-c2sm documentation page?
-* Code formatter
+* Code formatter. spack moved to black. I suggest we follow.
 
 
 # 2022.11.15
