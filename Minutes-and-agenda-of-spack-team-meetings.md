@@ -17,10 +17,6 @@ Participants: Xavier, Jonas, Michael, Abishek, Dominic
    - When building blas/lapack the tolerance tests fail.
    - We need to discuss this with the experts (Annika).
 * Dominic invites Abishek and Samuel to MeteoSwiss Slack.
-* Why one single spack-c2sm documentation page, not md-files?
-* Code formatter
-  * spack uses PEP8, black, [flake8](https://spack.readthedocs.io/en/latest/contribution_guide.html#style-tests) with [exemptions](https://github.com/spack/spack/blob/develop/.flake8). I suggest we follow.
-
 
 # 2022.11.15
 Participants: Carlos, Michael, Dominic
