@@ -1,11 +1,22 @@
 # 2022.11.29
+Participants: Xavier, Jonas, Michael, Abishek, Dominic
+
 * Linking error on Piz Daint with nvhpc
+  - There's a problem with nvhpc that Theo and Harmen couldn't solve. There's a workaround right now. We still seek for a better solution.
 * Coordinate future of COSMO install commands
+  - Jonas suggests to keep `installcosmo` and `devbuildcosmo`. We agree.
+  - C2SM will take care of COSMO on Daint, MCH on Tsa.
 * `cosmo ~eccodes` doesn't work anymore. Cosmo [`depends_on('cosmo-grib-api-definitions', when='~eccodes')`](https://github.com/C2SM/spack-c2sm/blob/master/packages/cosmo/package.py#L56), which uses [github.com/elsagermann/libgrib-api-cosmo-resources](https://github.com/C2SM/spack-c2sm/blob/master/packages/cosmo-grib-api-definitions/package.py#L33), which doesn't exist anymore. What do we do?
-  * Remove grib from cosmo and fix +eccodes, and remove cosmo-grib-api-definitions?
+  - Remove grib from cosmo and fix +eccodes, and remove cosmo-grib-api-definitions?
+  - It's in [https://github.com/C2SM-RCM/libgrib-api-cosmo-resources](https://github.com/C2SM-RCM/libgrib-api-cosmo-resources). Dominic creates an issue to clean it up with Xavier
 * icon4py
    - missing setup.py, pyproject.toml etc.
+   - It's set up as namespace packages, thus setup.py in each folder. This gives you the option to not install them all, but choose.
+   - Samuel and Jonas will have a look at it, maybe Enrique or Hannes as well.
 * blas/lapack libs for ICON package of Sergey
+   - When building blas/lapack the tolerance tests fail.
+   - We need to discuss this with the experts (Annika).
+* Dominic invites Abishek and Samuel to MeteoSwiss Slack.
 * Why one single spack-c2sm documentation page, not md-files?
 * Code formatter
   * spack uses PEP8, black, [flake8](https://spack.readthedocs.io/en/latest/contribution_guide.html#style-tests) with [exemptions](https://github.com/spack/spack/blob/develop/.flake8). I suggest we follow.
