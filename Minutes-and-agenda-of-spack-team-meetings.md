@@ -6,6 +6,8 @@
 * icon4py
    - missing setup.py, pyproject.toml etc.
 * blas/lapack libs for ICON package of Sergey
+* Why one single spack-c2sm documentation page?
+* Code formatter
 
 
 # 2022.11.15
