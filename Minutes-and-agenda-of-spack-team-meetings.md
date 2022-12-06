@@ -1,6 +1,3 @@
-# Next meeting
-* Installing eccodes-2.19.0 on Daint took me 1h 26m. I think we need to provide an upstream (similar to the one on Balrin) for Jenkins, BuildBot and our users. Otherwise I think users will tend to stay on old versions of spack-c2sm, just because they don't want to rebuild.
-
 # 2022.11.29
 Participants: Xavier, Jonas, Michael, Abishek, Dominic
 
