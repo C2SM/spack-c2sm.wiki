@@ -2,12 +2,20 @@
 
 * Piz Daint upgrade 15.2.22
   - Upgrade to nvhpc 22.3
-
+  - We're looking for help from the Exclaim devs
+* srun testing
+  - also for dev_v0.18.1 now
+* Next meeting
+  - Xavier deletes the invite. Dominic sends out new ones.
 * gt4py and icon4py as Spack packages
-* Update from v0.10.8
+* Update from v0.18.1
    - cosmo,cosmo-dycore and int2lm run on Daint
    - icon runs on GPU as well
 * Upstream instances, release management v0.18.1
+   - Dominic presented an idea of versioned, immutable upstreams.
+* Sergey's icon package was adopted to work on daint.
+   - Current plan to introduce it after Piz Daint's update 15.2.22
+* Icon-Exclaim works now with dev-build, spack environments and buildbot.
 
 # 2022.11.29
 Participants: Xavier, Jonas, Michael, Abishek, Dominic
