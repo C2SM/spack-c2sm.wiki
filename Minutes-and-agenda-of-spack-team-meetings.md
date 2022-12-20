@@ -1,3 +1,14 @@
+# 2022.12.20
+
+* Piz Daint upgrade 15.2.22
+  - Upgrade to nvhpc 22.3
+
+* gt4py and icon4py as Spack packages
+* Update from v0.10.8
+   - cosmo,cosmo-dycore and int2lm run on Daint
+   - icon runs on GPU as well
+* Upstream instances, release management v0.18.1
+
 # 2022.11.29
 Participants: Xavier, Jonas, Michael, Abishek, Dominic
 
