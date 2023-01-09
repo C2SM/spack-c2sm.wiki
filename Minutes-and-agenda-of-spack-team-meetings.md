@@ -1,3 +1,7 @@
+# 2023.01.10
+* Docs (MD or io-page)
+* Agree on env v0.1 for upstream instance
+
 # 2022.12.20
 
 * Piz Daint upgrade 15.2.22
