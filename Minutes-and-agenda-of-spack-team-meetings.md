@@ -1,8 +1,19 @@
 # 2023.01.10
+* Daint upgrade
+  - Go-No-Go Meeting 17.Jan
+  - Upgrade 17.Feb
+  - Icon and Cosmo seem to work. Not validating but running.
+* Status of spack-c2sm v0.18.1
+  - Sam and Abishek will ask for Versions in Py4Icon and Gt4Py
+* problems with mo_util_texthash.f90 with Serialbox and nvidia for Sergey's package of icon
+  - not with the old package of icon
+  - Jonas will ask for help. Maybe Sergey, Xavier or Pirmin can help.
 * Docs (MD or io-page)
-* Agree on env v0.1 for upstream instance
-* problems with mo_util_texthash.f90 with Serialbox and nvidia
-* gt4py dycore deps in spack
+  - Michael takes a look of how to make io pages work for multiple versions and maybe with a preview function of the rendering
+* Agree on upstream content for Tsa and Daint
+  - We start an experiment in a new branch
+  - Dominic installs an upstream for Tsa and Daint on project/g110 with a Jenkins plan and pings Michael
+  - Michael makes use of the upstream and tests it
 
 # 2022.12.20
 
