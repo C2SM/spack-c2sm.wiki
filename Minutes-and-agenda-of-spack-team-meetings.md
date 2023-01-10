@@ -2,6 +2,7 @@
 * Docs (MD or io-page)
 * Agree on env v0.1 for upstream instance
 * problems with mo_util_texthash.f90 with Serialbox and nvidia
+* gt4py dycore deps in spack
 
 # 2022.12.20
 
