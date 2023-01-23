@@ -1,3 +1,10 @@
+# 2023.0.1.24
+* Spack v 0.18.1 unable to run ICON with Serialbox, possible discussion points below:
+  - Stick to v 0.17.1 on Daint
+  - Get rid of Serialbox on Daint
+  - Only support v0.17.1 for GPU-devs, users use 0.18.1
+  - Introduce 0.18.1 on Alps not on Daint
+  - Transfer to pure Spack package to avoid divergence between EXCLAIM and MCH/C2SM
 # 2023.01.10
 * Daint upgrade
   - Go-No-Go Meeting 17.Jan
