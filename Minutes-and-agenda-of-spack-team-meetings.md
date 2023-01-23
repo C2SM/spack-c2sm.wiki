@@ -1,5 +1,5 @@
 # 2023.0.1.24
-* Spack v 0.18.1 unable to run ICON with Serialbox, possible discussion points below:
+* Spack v 0.18.1 unable to run ICON with Serialbox [Ticket at CSCS pending](https://jira.cscs.ch/plugins/servlet/desk/portal/1/SD-57419), possible discussion points below:
   - Stick to v 0.17.1 on Daint
   - Get rid of Serialbox on Daint
   - Only support v0.17.1 for GPU-devs, users use 0.18.1
