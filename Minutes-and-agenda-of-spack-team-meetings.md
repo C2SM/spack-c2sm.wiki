@@ -5,6 +5,7 @@
   - Only support v0.17.1 for GPU-devs, users use v0.18.1
   - Introduce v0.18.1 on Alps not on Daint
   - Transfer to pure Spack package to avoid divergence between EXCLAIM and MCH/C2SM
+  - problem solved, Serialbox needs to be linked statically!
 * Spack locking problem
   - A deadlock when two processes try to upgrade a lock from read to write
   - A conceptual bug when a process tries to "upgrade" a "non-lock" to a write-lock
@@ -12,6 +13,7 @@
   - Tsa: Claw fails because Ant fails: Unable to find a javac compiler; com.sun.tools.javac.Main is not on the classpath. Perhaps JAVA_HOME does not point to the JDK. It is currently set to "/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.302.b08-0.el7_9.x86_64/jre"
   - Daint: Claw fails because Ant fails because OpenJDK fails: Permission denied: '/project/g110/spack/upstream/daint_v1/openjdk/11.0.15_10/gcc/vva3wvrqfcoaktjumjsyi3kd75hep6vr/legal/jdk.localedata/thaidict.md'
 * Test overview v0.18.1 https://github.com/C2SM/spack-c2sm/issues/624
+  - Decisions are added in issue
 # 2023.01.10
 * Daint upgrade
   - Go-No-Go Meeting 17.Jan
