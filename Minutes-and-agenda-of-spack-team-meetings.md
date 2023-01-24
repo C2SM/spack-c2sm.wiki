@@ -1,10 +1,17 @@
-# 2023.0.1.24
+# 2023.01.24
 * Spack v 0.18.1 unable to run ICON with Serialbox [Ticket at CSCS pending](https://jira.cscs.ch/plugins/servlet/desk/portal/1/SD-57419), possible discussion points below:
-  - Stick to v 0.17.1 on Daint
+  - Stick to v0.17.1 on Daint
   - Get rid of Serialbox on Daint
-  - Only support v0.17.1 for GPU-devs, users use 0.18.1
-  - Introduce 0.18.1 on Alps not on Daint
+  - Only support v0.17.1 for GPU-devs, users use v0.18.1
+  - Introduce v0.18.1 on Alps not on Daint
   - Transfer to pure Spack package to avoid divergence between EXCLAIM and MCH/C2SM
+* Test overview v0.18.1 https://github.com/C2SM/spack-c2sm/issues/624
+* Spack locking problem
+  - A deadlock when two processes try to upgrade a lock from read to write
+  - A conceptual bug when a process tries to "upgrade" a "non-lock" to a write-lock
+* Upstreams
+  - Tsa: Claw fails because Ant fails: Unable to find a javac compiler; com.sun.tools.javac.Main is not on the classpath. Perhaps JAVA_HOME does not point to the JDK. It is currently set to "/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.302.b08-0.el7_9.x86_64/jre"
+  - Daint: Claw fails because Ant fails because OpenJDK fails: Permission denied: '/project/g110/spack/upstream/daint_v1/openjdk/11.0.15_10/gcc/vva3wvrqfcoaktjumjsyi3kd75hep6vr/legal/jdk.localedata/thaidict.md'
 # 2023.01.10
 * Daint upgrade
   - Go-No-Go Meeting 17.Jan
