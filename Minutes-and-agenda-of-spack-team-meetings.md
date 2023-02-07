@@ -1,5 +1,6 @@
 # 2023.02.7
 * Icon on Balfrin
+* [ICON-PR](https://github.com/C2SM/spack-c2sm/pull/595)
 * Timeline for v0.18.1
 * Spack in icon-nwp
 * Docs
