@@ -1,9 +1,22 @@
 # 2023.02.7
 * Icon on Balfrin
+  - Dominic will create a PR for that test
 * [ICON-PR](https://github.com/C2SM/spack-c2sm/pull/595)
-* Timeline for v0.18.1
-* Spack in icon-nwp
+  - We still need to handle cosmo-eccodes-definitions
+* A stable branch of spack-c2sm for buildbot should work
+* Timeline for v0.18.1.1
+  - Daint upgrade was postponed ~end of February
+  - Make decisions on Thursday 16.Feb 14:00-15:00
+  - Upstream for Daint is ready to be tested. MCH decided to not have an upstream on Tsa.
+* Features for v0.18.1.2
+  - ICON as a CudaPackage
 * Docs
+  - There are now preview actions that preview the docs and post it to every PR commit.
+  - Jonas startet overhauling the docs for v0.18.1.1
+* icon4py and gt4py versions
+  - A first tag maybe after the functional merge
+
+
 # 2023.01.24
 * Spack v 0.18.1 unable to run ICON with Serialbox [Ticket at CSCS pending](https://jira.cscs.ch/plugins/servlet/desk/portal/1/SD-57419), possible discussion points below:
   - Stick to v0.17.1 on Daint
