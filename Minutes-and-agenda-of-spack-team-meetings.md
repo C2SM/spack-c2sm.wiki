@@ -1,3 +1,8 @@
+# 2023.02.7
+* Icon on Balfrin
+* Timeline for v0.18.1
+* Spack in icon-nwp
+* Docs
 # 2023.01.24
 * Spack v 0.18.1 unable to run ICON with Serialbox [Ticket at CSCS pending](https://jira.cscs.ch/plugins/servlet/desk/portal/1/SD-57419), possible discussion points below:
   - Stick to v0.17.1 on Daint
