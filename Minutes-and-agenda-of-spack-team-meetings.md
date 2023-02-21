@@ -1,3 +1,6 @@
+# 2023.02.21
+* Publish spack-c2sm v0.18.1.1 today?
+* test_cosmo.py for c2sm-features like version broken -> removed and fix in later release
 # 2023.02.7
 * Icon on Balfrin
   - Dominic will create a PR for that test
