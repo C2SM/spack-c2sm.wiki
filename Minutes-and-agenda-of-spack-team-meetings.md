@@ -1,6 +1,12 @@
 # 2023.02.21
 * Publish spack-c2sm v0.18.1.1 today?
+  - Dominic will create v0.18.1.0 on dev_v0.18.1
+  - We merge everything into main and create v0.18.1.1
+  - Dominic organizes a dedicated clean-up day in the week of the 6th March
 * test_cosmo.py for c2sm-features like version broken -> removed and fix in later release
+* ICON DSL
+  - Jonas is visiting Exclaim tomorrow, and they start working on ICON DSL
+  - gt4py has a tag
 # 2023.02.7
 * Icon on Balfrin
   - Dominic will create a PR for that test
