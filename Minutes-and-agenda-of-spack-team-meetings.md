@@ -1,3 +1,6 @@
+# 2023.03.21
+* dace fix
+* dace plus serialbox fix
 # 2023.02.21
 * Publish spack-c2sm v0.18.1.1 today?
   - Dominic will create v0.18.1.0 on dev_v0.18.1
