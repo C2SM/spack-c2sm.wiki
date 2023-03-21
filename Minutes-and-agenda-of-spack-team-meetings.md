@@ -1,6 +1,9 @@
 # 2023.03.21
 * dace fix
+  - The icon package needs a variant for it #697
 * dace plus serialbox fix
+  - Creates a decoding error.
+* Find a solution to do something like this: `spack install icon fcgroup='(DACE,externals/dace_icon,-O1),(JSBACH,externals/jsbach_icon,-O0)'`
 # 2023.02.21
 * Publish spack-c2sm v0.18.1.1 today?
   - Dominic will create v0.18.1.0 on dev_v0.18.1
