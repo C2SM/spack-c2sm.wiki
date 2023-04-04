@@ -1,3 +1,15 @@
+# 2023.04.04
+* Balfrin update
+  - There was a caching problem on BuildBot on Balfrin. It was due to the old version of spack-c2sm in use. Newer version solve this. Moving forward with icon will solve the problem eventually.
+  - Dominic will ask CSCS to provide OpenBLAS in the upstream.
+* Compilation on Daint
+  - Should we provide a non-spack compilation for ICON?
+  - MCH and C2SM are not interested to support one. Will and Sergey are though.
+* Exclaim
+  - latest icon4py and gt4py are building
+  - some design around variants are going on
+  - Abishek will organize a meeting to review the design of the build system
+
 # 2023.03.21
 * dace fix
   - The icon package needs a variant for it #697
