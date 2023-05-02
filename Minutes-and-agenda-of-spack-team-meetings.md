@@ -1,3 +1,14 @@
+# 2023.05.02
+* Rttov in upstream on Daint
+* Upstream strategy on Daint/Balfrin
+* Tests of Python packages don't find key-modules shipped with spack for dev-build 
+  - https://github.com/C2SM/spack-c2sm/issues/721
+  - As Jenkins-user only!
+* cuda-gcc variant in ICON
+  - unused and untested
+  - a lot of code in `package.py` of ICON
+  - Remove?
+
 # 2023.04.04
 * Balfrin update
   - There was a caching problem on BuildBot on Balfrin. It was due to the old version of spack-c2sm in use. Newer version solve this. Moving forward with icon will solve the problem eventually.
