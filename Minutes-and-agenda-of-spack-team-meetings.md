@@ -1,3 +1,8 @@
+# 2023.05.16
+* Dominic creates doodle for other time slot of spack meeting
+* upstream PR
+* https://github.com/C2SM/spack-c2sm/issues/738
+
 # 2023.05.02
 * Rttov in upstream on Daint
 * Discuss BB implementation (after discussion with Ralf from DKRZ)
