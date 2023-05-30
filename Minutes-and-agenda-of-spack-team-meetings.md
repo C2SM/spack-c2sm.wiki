@@ -1,3 +1,28 @@
+# 2023.05.30
+* "Makes icon a CudaPackage" PR
+```
+# sysconfigs/<machine>/packages.yaml
+
+packages:
+  all:
+    variants: cuda_arch=80
+```
+
+```
+# spack.yaml
+spack:
+  specs:
+  - icon @develop %nvhpc gpu=80
+```
+https://github.com/C2SM/spack-c2sm/blob/main/test/system_test.py#L254-L267:
+```
+    def test_install_c2sm_test_cpu_gcc(self):
+        spack_env_dev_install_and_test(
+            'config/cscs/spack/v0.18.1.1/daint_cpu_gcc', 'icon-2.6.6')
+```
+uses the old API. How do we proceed?
+
+
 # 2023.05.16
 * Dominic creates doodle for other time slot of spack meeting
 * upstream PR
