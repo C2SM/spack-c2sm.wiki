@@ -21,6 +21,7 @@ https://github.com/C2SM/spack-c2sm/blob/main/test/system_test.py#L254-L267:
             'config/cscs/spack/v0.18.1.1/daint_cpu_gcc', 'icon-2.6.6')
 ```
 uses the old API. How do we proceed?
+Solution: Create a tag icon-2.6.6.1
 
 
 # 2023.05.16
