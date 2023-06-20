@@ -1,3 +1,6 @@
+# 2023.06.27
+* Sam Kellerhals will be back on July 10th. So the new meeting slot has to wait.
+
 # 2023.05.30
 * "Makes icon a CudaPackage" PR
 ```
