@@ -1,7 +1,14 @@
 # 2023.07.11
+* Sam Kellerhals is back. Dominic sends new doodle.
 * End support for spack-c2sm v0.17.0.1
+  * Deletion of upstream on Daint is okay
 * End support for spack-c2sm v0.18.0.0 - v0.18.1.3
+  * Deletion of upstream on Daint is okay
 * Upstream with DSL deps on Balfrin
+  * Jonas sends list of dependencies.
+  * Dominic creates design document at MCH.
+* Icon package
+
 # 2023.06.27
 * Sam Kellerhals will be back on July 10th. So the new meeting slot has to wait.
 
