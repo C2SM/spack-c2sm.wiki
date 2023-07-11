@@ -1,3 +1,7 @@
+# 2023.07.11
+* End support for spack-c2sm v0.17.0.1
+* End support for spack-c2sm v0.18.0.0 - v0.18.1.3
+
 # 2023.06.27
 * Sam Kellerhals will be back on July 10th. So the new meeting slot has to wait.
 
