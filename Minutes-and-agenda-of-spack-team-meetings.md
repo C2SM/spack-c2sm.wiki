@@ -1,3 +1,14 @@
+# 2023.07.25
+* spack clean up daint : Xavier will send a mail Friday , removal 16.08.2023 - contact support@c2sm.ethz.ch
+* spack icon testing: cannot see the log file. Should have the log in case of failure.
+    * currently issue with Jenkins cloning dkrz repo
+    * possibly review the list of test
+    * check if srun works for compiling on Balfrin
+* In packages one should use the variant not using the spec
+* Review the icon package : after october 2 in view for Alps
+* spack env activate side effect: inform user for the time being, discuss with CSCS. take further action later.
+
+
 # 2023.07.11
 * Sam Kellerhals is back. Dominic sends new doodle.
 * End support for spack-c2sm v0.17.0.1
