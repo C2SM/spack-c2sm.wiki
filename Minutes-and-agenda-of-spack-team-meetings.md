@@ -1,3 +1,9 @@
+# 2023.08.8
+* srun related arguments in cosmo-dycore
+* py-pybind11 version lock
+* isolate Ci runs with 
+`export SPACK_DISABLE_LOCAL_CONFIG=true` and `export SPACK_USER_CACHE_PATH=/tmp/spack`
+
 # 2023.07.25
 * spack clean up daint : Xavier will send a mail Friday , removal 16.08.2023 - contact support@c2sm.ethz.ch
 * spack icon testing: cannot see the log file. Should have the log in case of failure.
