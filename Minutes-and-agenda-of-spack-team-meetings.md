@@ -1,8 +1,14 @@
 # 2023.08.8
 * srun related arguments in cosmo-dycore
+    * The quoted variants don't work in spack v0.20
+    * We move the machine specific slurm instructions to the cosmo repository
 * py-pybind11 version lock
-* isolate Ci runs with 
-`export SPACK_DISABLE_LOCAL_CONFIG=true` and `export SPACK_USER_CACHE_PATH=/tmp/spack`
+    * gt4py uses the system python instead of the one provided by spack
+* isolate CI runs with `export SPACK_DISABLE_LOCAL_CONFIG=true` and `export SPACK_USER_CACHE_PATH=spack-c2sm/cache-path`
+    * We could put this into spack-c2sm/setup-env.sh
+* clean up after spack update
+    * Dominic will look into this once Balfrin is back
+    * We need documentation what to delete if variants are changed in the spack env and if the icon configure is edited
 
 # 2023.07.25
 * spack clean up daint : Xavier will send a mail Friday , removal 16.08.2023 - contact support@c2sm.ethz.ch
