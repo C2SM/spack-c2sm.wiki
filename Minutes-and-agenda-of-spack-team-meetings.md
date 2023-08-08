@@ -4,7 +4,7 @@
     * We move the machine specific slurm instructions to the cosmo repository
 * py-pybind11 version lock
     * gt4py uses the system python instead of the one provided by spack
-* isolate CI runs with `export SPACK_DISABLE_LOCAL_CONFIG=true` and `export SPACK_USER_CACHE_PATH=spack-c2sm/cache-path`
+* isolate CI runs with `export SPACK_DISABLE_LOCAL_CONFIG=true` and `export SPACK_USER_CACHE_PATH=$(spack-c2sm)/user-cache`
     * We could put this into spack-c2sm/setup-env.sh
 * clean up after spack update
     * Dominic will look into this once Balfrin is back
