@@ -1,6 +1,17 @@
 # 2023.08.22
 * fix needed for fc-group variant for v0.20.1
+    * needed some adjusting, since ";" is not allowed in a spec in v0.20.1
+    * We need to take a decision if v0.20.1 should run on Tsa.
 * Alps, Spack and EXCLAIM
+    * Preliminary access is given to a Alps vCluster (H100 ?) to EXCLAIM
+    * Coordination with a bigger audience of EXCLAIM need to happen
+* PyBind issue
+    * Enrique is back as of today and will look into it.
+* Icon-DSL dependencies on Balfrin
+    * MCH will discuss internally if EXCLAIM should directly ask for upstream change requests.
+* Spack long path issue
+    * Paths can't be longer than 127 characters.
+    * On BuildBot the cache-folder is moved to the same level as spack-c2sm.
 
 # 2023.08.8
 * srun related arguments in cosmo-dycore
