@@ -1,3 +1,7 @@
+# 2023.08.22
+* fix needed for fc-group variant for v0.20.1
+* Alps, Spack and EXCLAIM
+
 # 2023.08.8
 * srun related arguments in cosmo-dycore
     * The quoted variants don't work in spack v0.20
