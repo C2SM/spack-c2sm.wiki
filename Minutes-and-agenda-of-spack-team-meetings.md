@@ -1,3 +1,12 @@
+# 2023.09.05
+* Michael's problem with flexpart-cosmo
+    * dev-build works, but install doesn't
+* Tsa v0.20.1
+    * no timeline yet
+* MCH is experimenting with a binary cache
+    * MCH will let the other spack dev's know about the ongoing work.
+* ICON-DSL PRs coming in and new packages
+
 # 2023.08.22
 * fix needed for fc-group variant for v0.20.1
     * needed some adjusting, since ";" is not allowed in a spec in v0.20.1
