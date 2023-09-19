@@ -1,3 +1,12 @@
+# 2023.09.19
+* LD_LIBRARY_PATH in spack v0.20
+    * we need to test it to see if it affects anything
+* spack-c2sm testing
+    * ICON22 will look into using C2SM's testing script in icon-nwp
+* spack for COSMO
+    * Ulrich Schettler is considering using spack to fetch dependencies of ICON.
+    * Dominic is trying to put Sergey's ICON package and deps into spack/spack.
+
 # 2023.09.05
 * Michael's problem with flexpart-cosmo
     * dev-build works, but install doesn't
