@@ -1,10 +1,18 @@
+#2023.10.03
+* icon4py
+    * New dependencies were added, some of them are now optional, but this hasn't made it to spack-c2sm yet.
+    * There's a problem with maybe nested venvs, surely with "contaminated" PYTHONPATH. Resetting PYTHONPATH is a solution, https://github.com/C2SM/spack-c2sm/compare/main...nested_venv might be an other one.
+    * Daint's upstream is less populated than before, thus the builds of the CI of icon4py, icon-dsl, gt4py take longer.
+* ICON in spack
+    * Sergey hesitated to collaborate, thus Dominic closed the PR https://github.com/spack/spack/pull/40043
+
 # 2023.09.19
 * LD_LIBRARY_PATH in spack v0.20
     * we need to test it to see if it affects anything
 * spack-c2sm testing
     * ICON22 will look into using C2SM's testing script in icon-nwp
 * spack for COSMO
-    * Ulrich Schettler is considering using spack to fetch dependencies of ICON.
+    * Ulrich Schättler is considering using spack to fetch dependencies of ICON.
     * Dominic is trying to put Sergey's ICON package and deps into spack/spack.
 
 # 2023.09.05
