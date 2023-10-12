@@ -1,4 +1,4 @@
-#2023.10.03
+# 2023.10.03
 * icon4py
     * New dependencies were added, some of them are now optional, but this hasn't made it to spack-c2sm yet.
     * There's a problem with maybe nested venvs, surely with "contaminated" PYTHONPATH. Resetting PYTHONPATH is a solution, https://github.com/C2SM/spack-c2sm/compare/main...nested_venv might be an other one.
