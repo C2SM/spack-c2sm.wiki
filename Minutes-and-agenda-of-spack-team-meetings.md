@@ -1,3 +1,7 @@
+# 2023.10.17
+* Dominic adds concertizer reuse=True in sysconfigs.
+* Vial has PR and worked pretty smoothly.
+
 # 2023.10.03
 * icon4py
     * New dependencies were added, some of them are now optional, but this hasn't made it to spack-c2sm yet.
