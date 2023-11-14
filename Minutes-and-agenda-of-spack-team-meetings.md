@@ -1,3 +1,12 @@
+# 2023.11.14
+* Testing of branches in spack-c2sm
+    * Jonas creates a tag for icon-c2sm and updates the tests.
+    * Dominic identifies all packages that have tests based on branches, contacts the owners.
+    * Beginning of December we will remove tests of branches if they fail.
+    * ICON-C will pick up the task to extend the BB scripts such that they can be launched by BB, users, spack.
+* Balfrin upgrade
+    * 22.Nov an update is scheduled for Balfrin
+
 # 2023.10.17
 * Dominic adds concertizer reuse=True in sysconfigs.
 * Vial has PR and worked pretty smoothly.
