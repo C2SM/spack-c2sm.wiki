@@ -1,3 +1,17 @@
+# 2023.11.28
+* ICON package
+    * Sergey has been informed in greater detail. We're going to meet with him.
+* Package maintainers
+    * Dominic will create an issues, so we can tackle the problem async.
+* Testing of package's branches
+    * Assigned!
+* Daint's upstream
+    * Abishek is working on populating the upstream more.
+* New gt4py version is causing issues
+    * Abishek is having some issues with a PR.
+* Balfrin upgrade
+    * We'll keep you updated about the upgrade in Slack.
+
 # 2023.11.14
 * Testing of branches in spack-c2sm
     * Jonas creates a tag for icon-c2sm and updates the tests.
