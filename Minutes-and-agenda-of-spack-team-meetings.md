@@ -1,3 +1,10 @@
+# 2023.12.12
+* With spack v0.20 apparently `spack dev-build <package> @<my_string>` doesn't work any more and no longer shows up in their Developer Workflows Tutorial. But if the version specifier matches a known version, spack will use the local repository and treat it as if it was the specified version.
+    * The tutorial shifted from dev-build (back in 2019)
+https://spack-tutorial.readthedocs.io/en/lanl19/tutorial_developer_workflows.html
+to using spack environments (latest tutorial)
+https://spack-tutorial.readthedocs.io/en/latest/tutorial_developer_workflows.html
+
 # 2023.11.28
 * ICON package
     * Sergey has been informed in greater detail. We're going to meet with him.
