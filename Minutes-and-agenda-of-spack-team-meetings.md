@@ -4,6 +4,7 @@
 https://spack-tutorial.readthedocs.io/en/lanl19/tutorial_developer_workflows.html
 to using spack environments (latest tutorial)
 https://spack-tutorial.readthedocs.io/en/latest/tutorial_developer_workflows.html
+* How to have more flexibility with the ICON package
 
 # 2023.11.28
 * ICON package
