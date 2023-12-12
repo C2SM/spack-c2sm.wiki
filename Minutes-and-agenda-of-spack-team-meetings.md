@@ -4,7 +4,14 @@
 https://spack-tutorial.readthedocs.io/en/lanl19/tutorial_developer_workflows.html
 to using spack environments (latest tutorial)
 https://spack-tutorial.readthedocs.io/en/latest/tutorial_developer_workflows.html
+  * Problem if dev_path=workspace/my_plan@2/, Jonas open a ticket at CSCS to fix Jenkins
 * How to have more flexibility with the ICON package
+   - spack provides "fflags" "cflags" and "cppflags", can be defined in `spack.yaml`
+   - make variant to pass configure-options, Jonas opens issue about that
+* ICON package: Different set of debugging flags
+ - Open an issue to keep for early next year, Jonas opens issue
+* CMake build option for icon4py stencils in icon-exclaim, Jonas checks how fortran-support implements this
+* Status of discussion regarding spack refactoring, will be discussed on Wednesday
 
 # 2023.11.28
 * ICON package
