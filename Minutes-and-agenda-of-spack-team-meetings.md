@@ -1,3 +1,6 @@
+# 2024.01.9
+Happy New Year
+* `--enable-loop-exchange` and `-disable-loop-exchange` both set for GPU-build of ICON
 # 2023.12.12
 * With spack v0.20 apparently `spack dev-build <package> @<my_string>` doesn't work any more and no longer shows up in their Developer Workflows Tutorial. But if the version specifier matches a known version, spack will use the local repository and treat it as if it was the specified version.
     * The tutorial shifted from dev-build (back in 2019)
