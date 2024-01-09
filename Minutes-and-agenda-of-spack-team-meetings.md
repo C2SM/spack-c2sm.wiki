@@ -1,6 +1,18 @@
-# 2024.01.9
+# 2024.01.09
 Happy New Year
 * `--enable-loop-exchange` and `-disable-loop-exchange` both set for GPU-build of ICON
+    * Issue is open: https://github.com/C2SM/spack-c2sm/issues/897
+    * Extend Icon package to support DSL's fused options. -> next DSL planning
+    * Extend Icon package to support DSL's serialized option. -> next DSL planning
+* dev-build
+    * dev_path problem with Jenkin's "@" in the file path is fixed, by reconfiguring Jenkins.
+    * flexpart and fdb use dev-build
+* Icon has "extra-config-args" now
+    * This can be used as `extra-config-args=--disable-something`
+    * This can be MISused as `extra-config-args=--enable-fused`
+* Separate machine config from spack-c2sm
+    * John will give input
+
 # 2023.12.12
 * With spack v0.20 apparently `spack dev-build <package> @<my_string>` doesn't work any more and no longer shows up in their Developer Workflows Tutorial. But if the version specifier matches a known version, spack will use the local repository and treat it as if it was the specified version.
     * The tutorial shifted from dev-build (back in 2019)
