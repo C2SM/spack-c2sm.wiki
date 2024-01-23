@@ -1,3 +1,8 @@
+# 2024.01.23
+* Introduce Sergey's package of Icontools
+  - Current package not working with MPI (EXCLAIM might need it)
+  - Licence not clarified with Sergey
+
 # 2024.01.09
 Happy New Year
 * `--enable-loop-exchange` and `-disable-loop-exchange` both set for GPU-build of ICON
