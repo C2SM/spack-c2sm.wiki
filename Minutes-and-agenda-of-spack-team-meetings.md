@@ -2,6 +2,8 @@
 * Introduce Sergey's package of Icontools
   - Current package not working with MPI (EXCLAIM might need it)
   - Licence not clarified with Sergey
+* Work on Spack to be ready for Alps
+  - Automatic detection of upstream instances
 
 # 2024.01.09
 Happy New Year
