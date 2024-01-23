@@ -2,8 +2,17 @@
 * Introduce Sergey's package of Icontools
   - Current package not working with MPI (EXCLAIM might need it)
   - Licence not clarified with Sergey
+  - Xavier organises meeting with Sergey about ICON spack packages
 * Work on Spack to be ready for Alps
   - Automatic detection of upstream instances
+  - Dominic knows more about this workflow, scripts are part of spack-c2sm
+  - May be difficult with BuildBot
+* Sam and Abishek work on Pre-Alps
+  - Plan is to use spack-c2sm eventually
+* Fork of Dominic
+  - Better use fork at C2SM, ask Dominic
+  - Jonas makes fork into C2SM
+
 
 # 2024.01.09
 Happy New Year
