@@ -1,3 +1,8 @@
+# 2024.02.06
+* Fork is superseded by upgrade to spack v0.21.1. We expect this to be merged before MCH goes into production.
+* Dominic will invite Mathieu to the spack-c2sm meeting.
+
+
 # 2024.01.23
 * Introduce Sergey's package of Icontools
   - Current package not working with MPI (EXCLAIM might need it)
