@@ -1,6 +1,6 @@
 # 2024.02.06
 * Fork is superseded by upgrade to spack v0.21.1. We expect this to be merged before MCH goes into production.
-* Dominic will invite Mathieu to the spack-c2sm meeting.
+* Dominic will invite Matthieu to the spack-c2sm meeting.
 
 
 # 2024.01.23
