@@ -1,3 +1,5 @@
+# 2024.02.20
+* replace blas/lapack on Daint
 # 2024.02.06
 * Fork is superseded by upgrade to spack v0.21.1. We expect this to be merged before MCH goes into production.
 * Dominic will invite Matthieu to the spack-c2sm meeting.
