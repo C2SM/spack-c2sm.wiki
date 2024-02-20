@@ -1,9 +1,17 @@
 # 2024.02.20
 * replace blas/lapack on Daint
+  - numpy conflicts with nvhpc's built-in blas/lapack
+  - How do we progress?
+    It's maintaining two versions of spack vs. updating spack on Daint and solving the blas/lapack problem.
+    Abishek will bring this to the EXCLAIM team.
+* upgrade to spack 0.21.1
+  - Daint runs but Tsa and Balfrin pose a problem. Dominic will look into it.
+* spack-c2sm with a squashfs
+  - reusing the installed libs failed at first for Matthieu.
+
 # 2024.02.06
 * Fork is superseded by upgrade to spack v0.21.1. We expect this to be merged before MCH goes into production.
 * Dominic will invite Matthieu to the spack-c2sm meeting.
-
 
 # 2024.01.23
 * Introduce Sergey's package of Icontools
