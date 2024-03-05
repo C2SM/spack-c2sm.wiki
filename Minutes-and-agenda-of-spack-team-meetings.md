@@ -1,3 +1,6 @@
+# 2024.03.05
+* spack update is blocked by some gt4py dependencies. There's is a plan to go forward. This will be the last version supported for Daint.
+
 # 2024.02.20
 * replace blas/lapack on Daint
   - numpy conflicts with nvhpc's built-in blas/lapack
