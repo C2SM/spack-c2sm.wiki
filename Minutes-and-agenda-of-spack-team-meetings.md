@@ -2,7 +2,7 @@
 * spack v0.21.1
   - There are still red tests. We're in no hurry, so we wait for Jonas.
 * Icon package with Sergey
-  - John Biscomb is trying to us CMake to build ICON.
+  - John Biscomb is trying to use CMake to build ICON, thus it's not the right time to create a spack package.
   - Dominic is not going to proceed on the Icon package for spack, for now.
 * Stackinator
   - C2SM will use the Stackinator to create user environments.
