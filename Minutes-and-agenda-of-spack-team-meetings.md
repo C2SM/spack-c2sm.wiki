@@ -1,3 +1,15 @@
+# 2024.03.19
+* spack v0.21.1
+  - There are still red tests. We're in no hurry, so we wait for Jonas.
+* Icon package with Sergey
+  - John Biscomb is trying to us CMake to build ICON.
+  - Dominic is not going to proceed on the Icon package for spack, for now.
+* Stackinator
+  - C2SM will use the Stackinator to create user environments.
+  - There will be project based software stacks.
+  - MCH encountered a problem with the mounted squashfs in scripts that call other scripts and some of them are auto-generated. Some nested environments didn't see the squashfs. We think there is a way to make it work, we just decided it's too much work for us, since we mount uenvs permanently.
+
+
 # 2024.03.05
 * spack update is blocked by some gt4py dependencies. There's is a plan to go forward. This will be the last version supported for Daint.
 
