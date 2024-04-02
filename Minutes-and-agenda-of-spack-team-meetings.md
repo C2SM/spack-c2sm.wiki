@@ -1,3 +1,14 @@
+# 2024.04.02
+* spack v0.21.1
+  - There are still red tests.
+  - We can drop support of Daint, for the failing Icon tests.
+  - Issue has been raised Feb 14th: https://github.com/C2SM/spack-c2sm/issues/911 . Icon Exclaim with Gt4py doesn't build.
+  - Xavier will forward the issue to the Exclaim board.
+* Icon build system
+  - We don't have any intel.
+* Open issues
+
+
 # 2024.03.19
 * spack v0.21.1
   - There are still red tests. We're in no hurry, so we wait for Jonas.
