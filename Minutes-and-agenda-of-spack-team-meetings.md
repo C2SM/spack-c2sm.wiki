@@ -1,3 +1,10 @@
+# 2024.04.16
+* spack v0.21.1
+  - Gt4Py issues. Bumping up the typing extension versions doesn't help. The package concretizes to 2 versions of pip.
+  - Using externally installed packages might give more insight where the problem is coming form.
+  - We need a team of experts, spack, icon-dsl, gt4py to tackle to issues together.
+* Open issues
+
 # 2024.04.02
 * spack v0.21.1
   - There are still red tests.
