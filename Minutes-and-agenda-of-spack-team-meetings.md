@@ -1,3 +1,12 @@
+# 2024.04.30
+* spack v0.21.1
+  - Icon4py gt4py is fixed.
+  - icon exclaim still has a problem with lapack + blas on Daint
+* machine locking
+  - we'll try without locking spack-c2sm and fall back to locking if required.
+  - The uenvs group libraries together. Thus deprecation of old versions can happen bunch by bunch, rather than lib by lib. That scales well.
+
+
 # 2024.04.16
 * spack v0.21.1
   - Gt4Py issues. Bumping up the typing extension versions doesn't help. The package concretizes to 2 versions of pip.
