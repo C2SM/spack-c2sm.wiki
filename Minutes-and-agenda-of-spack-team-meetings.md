@@ -1,5 +1,6 @@
 # 2024.05.14
 * Finally upgrade spack to v0.21.1!
+* pytest fixtures
 # 2024.04.30
 * spack v0.21.1
   - Icon4py gt4py is fixed.
