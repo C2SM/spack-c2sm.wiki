@@ -1,6 +1,10 @@
 # 2024.05.14
 * Finally upgrade spack to v0.21.1!
+  - There's a problem with MPI and HD5 in mch-environment/v6. Dominic will look into it.
+  - We decided to merge dev_v0.21.1 even though the blas/lapack problem on Daint remains.
 * pytest fixtures
+  - We agreed that the proposed solution shall be implemented.
+
 # 2024.04.30
 * spack v0.21.1
   - Icon4py gt4py is fixed.
