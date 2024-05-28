@@ -1,3 +1,13 @@
+# 2024.05.28
+* mch-environment/v6 update
+  - Waiting on CSCS
+* Alps infrastructure
+  - Replaced python's unittest with pytest
+  - Tests can be called for different uenvs
+  - A version of icon was compiled on Säntis
+* Icon and Spack version
+  - Icon contains a lot of spack-c2sm versions. We only need the versions in the spack_tag, everything else can be removed.
+
 # 2024.05.14
 * Finally upgrade spack to v0.21.1!
   - There's a problem with MPI and HD5 in mch-environment/v6. Dominic will look into it.
