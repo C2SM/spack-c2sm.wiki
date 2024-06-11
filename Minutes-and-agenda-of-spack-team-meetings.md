@@ -1,3 +1,15 @@
+# 2024.06.11
+* mch-environment/v6 update
+  - Waiting on CSCS
+  - Matthieu will reach out to Ben
+* uenvs in CI
+  - We need Balfrin's uenv in the uenv registry
+* StackySpack
+  - This is Dominic's experiment to strip away as much complexity as possible with loosing as little functionality as possible.
+* Spack on Euler
+  - Euler will come with software installed by spack
+  - There's no nice curated compilers.yaml etc.
+
 # 2024.05.28
 * mch-environment/v6 update
   - Waiting on CSCS
