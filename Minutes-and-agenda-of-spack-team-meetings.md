@@ -1,3 +1,7 @@
+# 2024.06.25
+* py-tabulate
+  - The package was extended with v0.8.10, but that extension was never upstreamed. Dominic took care of it: [/scratch/mch/jenkins/workspace/stackyspack_PR-4](https://github.com/spack/spack/pull/44604/files). Please always upstream to help reduce the long term maintenance cost of spack-c2sm.
+
 # 2024.06.11
 * mch-environment/v6 update
   - Waiting on CSCS
