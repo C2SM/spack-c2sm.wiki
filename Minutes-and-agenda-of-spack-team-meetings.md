@@ -1,3 +1,15 @@
+# 2024.07.23
+* Discontinue support of Tsa, Daint, Dom in main.
+  - MCH thinks Tsa is no longer used. But we wait for the thumbs up.
+  - Jonas will think about how to test COSMO, infero, int2lm and oasis.
+* Flaky test
+  - They are slowing CI down.
+* Jenkins triggers
+  - Reevaluate once Daint is powered off.
+  - MCH's reasoning why to do it: https://meteoswiss.atlassian.net/wiki/spaces/APN/pages/235736706/Deprecation+of+GitHub+keywords+triggers+for+Jenkins+plans
+* Future mch-environment/v7 on Balfrin
+  - Currently we think the problem is in eccodes.
+
 # 2024.07.08
 * Icon Alps building
   - hdf5%gcc caused an issue with emvorado and rttov (because there's a fortran interface)
