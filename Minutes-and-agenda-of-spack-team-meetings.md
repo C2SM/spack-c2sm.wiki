@@ -1,3 +1,12 @@
+# 2024.08.06
+* Strategy of spack-c2sm for the remainder of the year
+  - Drop old machines + remove the upstream things used for Daint
+  - Simplify sysconfigs to achieve a machine independent config
+  - Upgrade to spack v0.22
+  - Make use of ICON in spack
+  - Add Santis to CI
+  - Simplify CI
+
 # 2024.07.23
 * Discontinue support of Tsa, Daint, Dom in main.
   - MCH thinks Tsa is no longer used. But we wait for the thumbs up.
