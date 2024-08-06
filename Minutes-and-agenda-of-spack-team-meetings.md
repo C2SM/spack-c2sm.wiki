@@ -3,7 +3,7 @@
   - Drop old machines + remove the upstream things used for Daint
   - Simplify sysconfigs to achieve a machine independent config
   - Upgrade to spack v0.22
-  - Make use of ICON in spack
+  - Make use of Sergey's package description of ICON
   - Add Santis to CI
   - Simplify CI
 
