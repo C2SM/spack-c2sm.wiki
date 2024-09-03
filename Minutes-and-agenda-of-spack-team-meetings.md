@@ -1,3 +1,10 @@
+# 2024.09.03
+* Icon Variants
+  - We hold them until the Flag injection thing is solved.
+* Flag injection
+  - Doesn't work always.
+  - Matthieu and Dominic will look into it.
+
 # 2024.08.06
 * Strategy of spack-c2sm for the remainder of the year
   - Drop old machines + remove the upstream things used for Daint
