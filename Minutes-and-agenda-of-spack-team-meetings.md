@@ -1,5 +1,11 @@
-# 2024.09.17
-* Demo https://github.com/C2SM/spack-c2sm/pull/988
+# 2024.10.01
+* Demo https://github.com/C2SM/spack-c2sm/pull/1003
+* Icon package in spack
+  - It was introduced in spack v0.22
+  - Matthieu provides a uenv with spack v0.22 on Balfrin (in the week of the 14th Oct.)
+  - Dominic will do the initial adaption so we can plan on it.
+  - Tentative week to update, early Nov.
+* Spack on Alps
 
 # 2024.09.03
 * Icon Variants
