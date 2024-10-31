@@ -1,3 +1,6 @@
+# 2024.10.29
+* Only Dominic showed up.
+
 # 2024.10.15
 * uenv with spack v0.22 on Balfrin
   - OpenBLAS fails to build
