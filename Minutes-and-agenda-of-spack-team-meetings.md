@@ -1,3 +1,9 @@
+# 2024.11.12
+* uenv with spack v0.22
+* icon package
+* know-how transfer from Dominic
+* Open issues
+
 # 2024.10.29
 * Only Dominic showed up.
 
