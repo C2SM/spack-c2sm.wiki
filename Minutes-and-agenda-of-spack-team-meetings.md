@@ -1,3 +1,10 @@
+# 2024.11.26
+* v7
+  - Will be discussed by MCH
+* uenv with spack v0.22
+* Dominic's wrap up
+* @Xavier ask CSCS how to deploy a uenv on Balfrin, especially the one also used on Tödi.
+
 # 2024.11.12
 * uenv with spack v0.22
 * icon package
