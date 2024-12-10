@@ -1,3 +1,10 @@
+# 2024.12.12
+* spack v0.22 and mch-environment/v8
+  - dev branch is green
+  - Xavier will find out if the fix/jenkins branch of uenv will be merged. Ben knows.
+* Future meetings will be organized by Daniel
+  - and will also be about DevOps
+
 # 2024.11.26
 * v7
   - Will be discussed by MCH
