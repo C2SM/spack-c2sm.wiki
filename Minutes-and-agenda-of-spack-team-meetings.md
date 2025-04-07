@@ -3,6 +3,7 @@
 - who should attend
 - spack status : release planning, any news issue
 - ICON spack : Sergey will make a new version with the next ICON OSR
+- ICON doc: add testing info in the general doc : https://docs.icon-model.org/
 - compilation time on Alps / capstor : this is an issue - proposition from CSCS to build on dev/shm, would need to re-deploy exe for test
 - uenv : news
 - CSCS-CI: status and new
