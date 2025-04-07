@@ -10,7 +10,7 @@
 - ICON spack : Sergey will make a new version with the next ICON OSR : he will ping us for review
 - ICON doc: add testing info in the general doc : https://docs.icon-model.org/
 - compilation time on Alps / capstor : this is an issue - proposition from CSCS to build on dev/shm, would need to re-deploy exe for test
-  [] @xavier: create a C2SM task
+- [] @xavier: create a C2SM task  
 - CSCS-CI for ICON - status and news : currently deactivated, probably can be reactivated
 - On Santis all MPI and nproma test are failing : this will need some investigation
 - C2SM: seems with the new version of the cray-mpich async IO with 2 sided communication is broken
