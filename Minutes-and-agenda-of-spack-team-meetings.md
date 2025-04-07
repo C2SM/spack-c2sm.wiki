@@ -1,3 +1,13 @@
+# 2025.04.07
+- change meeting to devops+spack where to write minutes and tasks
+- who should attend
+- spack status : release planning, any news issue
+- ICON spack : Sergey will make a new version with the next ICON OSR
+- compilation time on Alps / capstor : this is an issue - proposition from CSCS to build on dev/shm, would need to re-deploy exe for test
+- uenv : news
+- CSCS-CI: status and new
+- check spack issues
+
 # 2024.12.12
 * spack v0.22 and mch-environment/v8
   - dev branch is green
