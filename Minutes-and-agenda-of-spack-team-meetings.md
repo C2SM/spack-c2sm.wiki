@@ -1,13 +1,23 @@
 # 2025.04.07
-- change meeting to devops+spack where to write minutes and tasks
-- who should attend
+- change meeting to devops+spack where to write minutes and tasks : C2SM will find a place
+- who should attend : C2SM core team
 - spack status : release planning, any news issue
-- ICON spack : Sergey will make a new version with the next ICON OSR
+   - MeteoSwiss currently using v0.22.2.1 in master and C2SM v0.22.2.2 (in icon.git)
+- uenv : s
+     - stays with 22 as long as it fine - C2SM need 0.22.3 because module were not working
+     - repo is now split, so we can now build the pipeline - now we have a C2SM repo, currently only Matthieu and maybe Xavier can trigger the pipeline - need to discuss with Ben. This allows to build and deploy in the build registry. We could have identical uenv for Balfrin and Santis.
+- spack v1.0 : this will be coming in June 2025 
+- ICON spack : Sergey will make a new version with the next ICON OSR : he will ping us for review
 - ICON doc: add testing info in the general doc : https://docs.icon-model.org/
 - compilation time on Alps / capstor : this is an issue - proposition from CSCS to build on dev/shm, would need to re-deploy exe for test
-- uenv : news
-- CSCS-CI: status and new
+  [] @xavier: create a C2SM task
+- CSCS-CI for ICON - status and news : currently deactivated, probably can be reactivated
+- On Santis all MPI and nproma test are failing : this will need some investigation
+- C2SM: seems with the new version of the cray-mpich async IO with 2 sided communication is broken
+- spack exclaim : currently no spack package for EXCLAIM - this will need further discussion at some point
 - check spack issues
+
+next meeting 19.05.2025 - 11:30-12:30
 
 # 2024.12.12
 * spack v0.22 and mch-environment/v8
