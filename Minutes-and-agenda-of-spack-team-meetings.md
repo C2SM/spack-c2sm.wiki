@@ -1,3 +1,27 @@
+# 2025.05.2025
+- spack : 
+   - currently no development
+   - who has the lead on C2SM side
+   - plan update to spack 1.0 or later possibly for october 2025, upgrade nvhpc on balfrin and santis
+   - seems no change needed because of exclaim : need to be coordinated with EXCLAIM and C2SM
+- uenv
+   - new image for santis: uenv image pull build::icon/25.2:v3
+   - this need to be tested for icon-exclaim (only) on balfrin : build::icon/25.2:1773507487
+   - this will then be availabe as uenv image pull build::icon/25.2:v3
+   - convention same uenv name means all the library versions are the same
+   - need to define the deployement
+   - may consider forcing spack icon build to build no dependencies
+- ci
+   - icon-ci on Santis is working, but there are some issues  : does not work when restarting single jobs. Only some users can do it, but it get also automatically triggered in some cases - probably work with a full re-run 
+   - [ ] @annika : test if full restart work
+   - need to figure out why we need one commit when restarting the CSCS CI
+   - [ ] @annika : check with Andreas if this can be tested
+   - eccodes-definintion not set correctly: setting files
+- icon-doc
+   - remember to add new documentation : https://docs.icon-model.org/
+- compilation time on Alps / capstor focus on CI : @daniel will create a C2SM tasks
+- next meeting
+
 # 2025.04.07
 - change meeting to devops+spack where to write minutes and tasks : C2SM will find a place
 - who should attend : C2SM core team
