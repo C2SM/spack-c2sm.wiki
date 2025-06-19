@@ -1,4 +1,9 @@
-# 2025.05.2025
+# 2025.06.20
+- ci
+   - Test cases on Säntis
+
+
+# 2025.05.19
 - spack : 
    - currently no development
    - who has the lead on C2SM side
