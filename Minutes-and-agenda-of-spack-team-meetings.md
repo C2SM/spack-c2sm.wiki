@@ -18,9 +18,9 @@
    - may consider forcing spack icon build to build no dependencies
 - ci
    - icon-ci on Santis is working, but there are some issues  : does not work when restarting single jobs. Only some users can do it, but it get also automatically triggered in some cases - probably work with a full re-run 
-   - [ ] @annika : test if full restart work
+   - [x] @annika : test if full restart work
    - need to figure out why we need one commit when restarting the CSCS CI
-   - [ ] @annika : check with Andreas if this can be tested
+   - [x] @annika : check with Andreas if this can be tested
    - eccodes-definintion not set correctly: setting files
 - icon-doc
    - remember to add new documentation : https://docs.icon-model.org/
