@@ -1,6 +1,17 @@
 # 2025.06.20
 - ci
    - Test cases on Säntis
+   - Matthieu checks mch_opr_r04b07_sstice_inst
+   - Check with Christian about nesting
+   - change of eccodes version will break CI on Säntis -> new uenv necessary
+- BuildBot
+   - Put necessary data on GitLFS for levante tests
+   - Test MRs on levante and have nightly builds on Balfrin and Säntis once testing is in place
+- Spack 1.0
+   - Plan to migrate before the end of the year
+- Default compiling options on Säntis
+   - add `nvmalloc` in link flags. Investigate `pgi-inlib` (slower build but brings performance. Dmitry says ECRAD 2x) but do not use it without testing.
+   - ask Spack to build without dependencies
 
 
 # 2025.05.19
