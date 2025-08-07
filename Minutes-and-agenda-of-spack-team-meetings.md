@@ -1,3 +1,7 @@
+# 2025.08.22
+- Spack
+   - Discuss: Compiling without emvorado uses eccodes%gcc instead of eccodes%nvhpc, which leads to weird "libgomp: TODO" error.
+
 # 2025.06.20
 - ci
    - Test cases on Säntis
