@@ -10,7 +10,7 @@
    - Add list of test cases per builder
    - Add description how to add test case
 - spack v1.0
-   - `v1.0.1` is [text](https://github.com/spack/spack/releases). Plan for bumping spack-c2sm and uenvs.
+   - `v1.0.1` is [out](https://github.com/spack/spack/releases). Plan for bumping spack-c2sm and uenvs.
 
 # 2025.06.20
 - ci
