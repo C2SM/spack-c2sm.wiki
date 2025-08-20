@@ -4,6 +4,8 @@
 - CI
    - Two-moment test cases on Säntis
    - mpi & nproma test fail on CPU, nproma test fails on GPU for mch_opr_r19b07_* cases on Balfrin & Säntis
+   - Compile time
+   - `+comin` on CPU
 - Documentation ICON
    - Add list of test cases per builder
    - Add description how to add test case
