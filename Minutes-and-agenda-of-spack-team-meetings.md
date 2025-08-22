@@ -1,16 +1,31 @@
 # 2025.08.22
 - Spack
-   - Discuss: Compiling without emvorado uses eccodes%gcc instead of eccodes%nvhpc, which leads to weird "libgomp: TODO" error.
-   - `+comin` on CPU
+   - Discuss: Compiling without emvorado uses eccodes%gcc instead of eccodes%nvhpc, which leads to weird "libgomp: TODO" error.  
+   - [ ] nvhpc will be added to the spec at least for santis, possibly also for balfrin 
+     
+   - `+comin` on CPU : there was an issue which was resolved in recent spack version. The fix was incorporated in our current spack version. On GPU there was no issue.
 - spack v1.0
    - `v1.0.1` is [out](https://github.com/spack/spack/releases) => plan for bumping spack-c2sm and uenvs.
+   - Matthieu will ask Ben about the timeline on having spack v1 with uenv which is a pre-requist.
 - CI
-   - mpi & nproma test fail on CPU, nproma test fails on GPU for mch_opr_r19b07_* cases (and others) on Balfrin & Säntis   
+   - mpi & nproma test fail on CPU, nproma test fails on GPU for mch_opr_r19b07_* cases (and others) on Balfrin & Säntis
+      - Currently it validates in the sense of tolerances, this is enough in principle as bit identity is not guaranteed.
+      - We could add a decomposition test with MPI using same tolerance on GPU or add a documentation for this.
    - Two-moment test cases on Säntis
+      - test are not passing on Säntis, it needs some workaroud which them make it slower on Balfrin -> not a solution
+      - a better solution would be to change the types in the microphysics : this seems to solve the problem, Axel would be ok with this, there is MR
    - Compile time
+      - compiling on devshem helps a bit but not very significant
+      - CI takes ca 35 min, this is ok for now
+      - put it on hold for now
+      - possibly add an option for compiling on devshem
+   - New CI at DKRZ / MPI-M and testing procedure
+      - it does not affect us directly
+      - we could help DKRZ to add some of the NWP physics test on levante,
 - Documentation ICON
    - Add list of test cases per builder
    - Add description how to add test case
+
 
 # 2025.06.20
 - ci
