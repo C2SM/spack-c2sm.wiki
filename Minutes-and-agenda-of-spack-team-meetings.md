@@ -2,15 +2,15 @@
 - Spack
    - Discuss: Compiling without emvorado uses eccodes%gcc instead of eccodes%nvhpc, which leads to weird "libgomp: TODO" error.
    - `+comin` on CPU
+- spack v1.0
+   - `v1.0.1` is [out](https://github.com/spack/spack/releases) => plan for bumping spack-c2sm and uenvs.
 - CI
+   - mpi & nproma test fail on CPU, nproma test fails on GPU for mch_opr_r19b07_* cases (and others) on Balfrin & Säntis   
    - Two-moment test cases on Säntis
-   - mpi & nproma test fail on CPU, nproma test fails on GPU for mch_opr_r19b07_* cases on Balfrin & Säntis
    - Compile time
 - Documentation ICON
    - Add list of test cases per builder
    - Add description how to add test case
-- spack v1.0
-   - `v1.0.1` is [out](https://github.com/spack/spack/releases) => plan for bumping spack-c2sm and uenvs.
 
 # 2025.06.20
 - ci
