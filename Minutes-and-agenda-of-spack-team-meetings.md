@@ -1,3 +1,11 @@
+# 2025.10.20
+- Migrated BB from balfrin to balfrinew
+- Spack v1.0: no update
+- Speed up build job in CI
+  - Save spack.lock
+  - Clone and build on /dev/shm
+- Find space to discuss changes in infrastructure of ICON beforehand
+
 # 2025.09.22
 - Spack
    - Update to spack v1: start in November
