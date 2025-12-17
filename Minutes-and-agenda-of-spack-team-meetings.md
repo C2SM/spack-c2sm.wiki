@@ -1,12 +1,28 @@
 # 2025.12.17
-- Is performance comparison Säntis - Balfrin still needed
+- Is performance comparison Säntis - Balfrin still needed : yes, at least one comparaison to see if there are potential low hanging fruit
 - Build times on Säntis & Balfrin
-  - Compile on compute nodes on /dev/shm on Balfrin
-  - Where do the differences between Balfrin & Säntis come from
-  - Add `+pgi-inlib` and `+cuda-graph` to spack.yaml for Säntis?
-- Balfrin on C2SM User Landing Page?
-- Quick update on GPU to GPU communication issue
-- Plan of spack 1.0 migration
+  - Compile on compute nodes on /dev/shm on Balfrin : 
+  - Where do the differences between Balfrin & Säntis come from  : we don't know
+  - Add `+pgi-inlib` and `+cuda-graph` to spack.yaml for Säntis? : need to be tested - at least nightly.
+    - could be added in a "production" configuration/builder
+
+- Balfrin on C2SM User Landing Page : yes, Daniel will migrate the build instruction and put a link in the MCH internal
+- Quick update on GPU to GPU communication issue: 3 test with g2g, without and with another option (thp_never) : still unclear if only in the coupled setup
+    - maybe trying with low timing granularity because there might be an effect from acc wait
+    - G2G seems to be slower on Santis
+    - maybe could be a mapping problem ?
+- Spack C2SM versioning: 
+   * there is a naming convention: SPACK_VERSION.SPACK_C2SM
+   * all admin can create a release / tag
+   * tag should be coordinated on the slack channel
+   * @Micheal will review permissions
+   
+- Plan from spack 1.0 migration:
+  * Make a migration hackathon
+  * need to define order of what need to be updated first, e.g. uenv vs spack
+  * maybe review testing
+  * Daniel and Matthieu make a plan and set a date for Hackathon, we should ask Ben
+
 
 
 # 2025.10.20
