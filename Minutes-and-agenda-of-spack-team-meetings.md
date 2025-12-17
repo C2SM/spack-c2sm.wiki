@@ -1,6 +1,9 @@
-# 2025.?
+# 2025.12.17
 - Is performance comparison Säntis - Balfrin still needed
-
+- Build times on Säntis & Balfrin
+  - Compile on compute nodes on /dev/shm on Balfrin
+  - 
+   
 # 2025.10.20
 - Migrated BB from balfrin to balfrinew
 - Spack v1.0: no update
