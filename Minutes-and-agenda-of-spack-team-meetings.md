@@ -4,6 +4,7 @@
   - Compile on compute nodes on /dev/shm on Balfrin
   - Where do the differences between Balfrin & Säntis come from
 - Balfrin on C2SM User Landing Page?
+- Quick update on GPU to GPU communication issue.
    
 # 2025.10.20
 - Migrated BB from balfrin to balfrinew
