@@ -5,8 +5,10 @@
   - Where do the differences between Balfrin & Säntis come from
   - Add `+pgi-inlib` and `+cuda-graph` to spack.yaml for Säntis?
 - Balfrin on C2SM User Landing Page?
-- Quick update on GPU to GPU communication issue.
-   
+- Quick update on GPU to GPU communication issue
+- Plan of spack 1.0 migration
+
+
 # 2025.10.20
 - Migrated BB from balfrin to balfrinew
 - Spack v1.0: no update
