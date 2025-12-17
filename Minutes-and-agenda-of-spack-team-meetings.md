@@ -3,7 +3,7 @@
 - Build times on Säntis & Balfrin
   - Compile on compute nodes on /dev/shm on Balfrin
   - Where do the differences between Balfrin & Säntis come from
-  - Add `+pgi-inlib` and `+cuda-graph` to spack.yaml for Säntis
+  - Add `+pgi-inlib` and `+cuda-graph` to spack.yaml for Säntis?
 - Balfrin on C2SM User Landing Page?
 - Quick update on GPU to GPU communication issue.
    
