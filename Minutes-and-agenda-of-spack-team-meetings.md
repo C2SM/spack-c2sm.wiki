@@ -1,3 +1,5 @@
+# 2026.01.28
+
 # 2025.12.17
 - Is performance comparison Säntis - Balfrin still needed : yes, at least one comparison to see if there are potential low hanging fruit
 - Build times on Säntis & Balfrin
