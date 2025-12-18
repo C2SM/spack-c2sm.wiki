@@ -1,5 +1,5 @@
 # 2025.12.17
-- Is performance comparison Säntis - Balfrin still needed : yes, at least one comparaison to see if there are potential low hanging fruit
+- Is performance comparison Säntis - Balfrin still needed : yes, at least one comparison to see if there are potential low hanging fruit
 - Build times on Säntis & Balfrin
   - Compile on compute nodes on /dev/shm on Balfrin : 
   - Where do the differences between Balfrin & Säntis come from  : we don't know
@@ -15,7 +15,7 @@
    * there is a naming convention: SPACK_VERSION.SPACK_C2SM
    * all admin can create a release / tag
    * tag should be coordinated on the slack channel
-   * @Micheal will review permissions
+   * @Mikael will review permissions
    
 - Plan from spack 1.0 migration:
   * Make a migration hackathon
