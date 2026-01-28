@@ -1,4 +1,22 @@
 # 2026.01.28
+- Spack 1.1.1 : planning a hackathon on the 4.1.26 : 
+  * update and make spack-c2sm ligher weight
+  * try to move as much as possible to upstream spack
+  * we take advantage of the fact that spack was split between the spack software and the reciepe. It is now easier to upstream, need to provide a maintainer and test.
+  * make the new spack-c2sm use the new spack
+  * upgrade all remaining packages
+  * split test of building (for merging), and actual test at CSCS (only nightly) for CI
+  * we still need spack-c2sm for private repo and specific option, but we should make it as small as possible
+- Upstreaming cosmo eccodes definition package to spack : warning there is a new name (now reflecting the name of the repo)
+- spack for ICON-EXCLAIM and merging back : we will recommend to the other partner to also use spack
+- ICON-EXCLAIM repo will be gone once merged back in icon-nwp, Q2 2026
+- Container on Alps: it is not possible to run a container on Balfrin and Santis.
+   * Xavier will ask CSCS what are the plans for Balfrin / Alps
+   * Probably need different solutions until October
+- We would like to use a container for Probtest also on Balfrin for LETKF, Daniel is working on it. For ICON we wait until we can use same container engine on Santis and Balfrin.
+- ICON Exclaim training : 3h training from EXCLAIM dev to the C2SM core team. C2SM is suppose to support key configurations running with the EXCLAIM code, starting in March 2026.
+- ICON open dev: Annika will likely go. Xavier will be looking from MeteoSwiss side if someone is going.
+
 
 # 2025.12.17
 - Is performance comparison Säntis - Balfrin still needed : yes, at least one comparison to see if there are potential low hanging fruit
