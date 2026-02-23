@@ -1,3 +1,21 @@
+# 2026.02.23
+- Spack 1.1.1
+* hackathon took place in February, good progress not everything ready
+* we have some CI pipeline, including github actions + nightly test at CSCS. In adition we can test a given package with trigger phrase in PR
+* we removed all package we were not aware off : contact maintainer of removed package - Daniel MeteoSwiss, Mathieu contact the others
+* how to rolle out / merge / timeline : 
+        * merge of the PR in spack-c2sm : once exclaim is ready
+        * on Balfrin : we create a new v8 using spack v1.0 - mid April
+        * on Santis  : do no release to user for now, waiting for new software stack
+- CSCS CI 
+* we should have it on Balfrin, start testing with ML forecast Varda
+* plan would be to replace BB with CSCS CI
+- ICON EXCLAIM merge
+* Plan is to have it complete by end of March
+- need to adapt the CI
+- start with keeping without gt4py for the MR  +  optional gt4py
+- and a nightly build with gt4py
+
 # 2026.01.28
 - Spack 1.1.1 : planning a hackathon on the 4.1.26 : 
   * update and make spack-c2sm ligher weight
