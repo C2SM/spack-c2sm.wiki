@@ -9,12 +9,19 @@
   - cray-mpich ?
   - timeline Mai 2026
   - C2SM will provide a road map of the different step for the upgrade
+  - Open question if MCH wants an icon version in the uenv
 - spack c2sm ci
-   - PR using fircrest
-   - it is currently failing
+   - PR using firecrest, decision : we will go for CSCS CI. Already working for Santis, we can reuse for balfrin. 
+   - it is currently failing on Santis because of os upgrade. icontools test is failing. 
+   - We should update which version of icon is build
 - ICON CI & EXCLAIM merge
-- Jenkins
-- Annika report from ICON open dev.
+  - test are not working for now
+  - need
+  - CI should still work with Fortran + OpenACC code
+  - 3 cases are still failing
+  - strategy: compilte without GT4py and test Fortran+OpenACC
+- Jenkins will be updated
+- Santis vs Balfrin is only 1.1x, seems to be horizontal advection and com. this would be something to loog at.
 
 # 2026.02.23
 - Spack 1.1.1
