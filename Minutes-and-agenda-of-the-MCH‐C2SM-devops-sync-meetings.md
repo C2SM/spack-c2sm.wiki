@@ -1,3 +1,21 @@
+# 2026.04.15
+- Upgrade spack 1.0 c2sm and uenv at MCH
+  - plan to upgrade software stack + spack 1.0 and use dedicated uenv for ICON (GH200 capable)
+  - timeline summer 2026
+- Upgrade spack 1.0 c2sm and uenv at C2SM
+  - plan to upgrade software stack - update to all to latest version
+  - need to check which cuda version can be used, seems cuda 12.8.0 is ok
+  - nvhpc 26.1
+  - cray-mpich ?
+  - timeline Mai 2026
+  - C2SM will provide a road map of the different step for the upgrade
+- spack c2sm ci
+   - PR using fircrest
+   - it is currently failing
+- ICON CI & EXCLAIM merge
+- Jenkins
+- Annika report from ICON open dev.
+
 # 2026.02.23
 - Spack 1.1.1
 * hackathon took place in February, good progress not everything ready
