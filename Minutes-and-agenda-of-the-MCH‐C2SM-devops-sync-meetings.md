@@ -9,7 +9,8 @@
   - there is now a requirement.txt in icon4py, we need to adapt to use this also when building with spack.
 - CI for EXCLAIM and ICON
   - regular test, without gt4py, are working
-  - tests with gt4py are failing currently
+  - tests with gt4py are failing currently¨
+  - Xavier should ask CSCS how to organize new service accoutns for CI , one per project or one for all
   
 
 
