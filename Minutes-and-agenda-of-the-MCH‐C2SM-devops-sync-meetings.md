@@ -1,3 +1,18 @@
+# 2026.05.18
+- Upgrading software stack and spack for ICON at MCH
+  - new software stack of ICON in June based on spack 1.x
+  - use a uenv for ICON only
+  - deploy in operation in fall at MCH
+  - C2SM has something, all latest except eccodes. Hdf5 has an issue. C2SM (Mikael) is doing further test and will contact Xavier once completed.
+  - to use icon uenv MCH should change to CSCS CI
+- Receipe for ICON with DSL
+  - there is now a requirement.txt in icon4py, we need to adapt to use this also when building with spack.
+- CI for EXCLAIM and ICON
+  - regular test, without gt4py, are working
+  - tests with gt4py are failing currently
+  
+
+
 # 2026.04.15
 - Upgrade spack 1.0 c2sm and uenv at MCH
   - plan to upgrade software stack + spack 1.0 and use dedicated uenv for ICON (GH200 capable)
