@@ -1,3 +1,36 @@
+# 2026.06.16
+- Validation of ICON with new uenv
+   - Probtest not validating with new env, likely due to RBF
+   - Tested with +33h simulation : looks ok
+   - testing with pre-computed RBF coefficient, Dylan, Philipp (Stark) and Christoph can help there
+   - CPU-GPU validation is still pending, 3 already validated and one failling, to be further checked
+- MCH uenv upgrade
+   - Xavier will open a ticket to get same uenv + eccodes and cosmo-definition
+   - need to change eccode build with jasper
+- New building procedure for build ICON
+  - how to integrate icon4py
+  - currently not possible to concretize everything together: we take icon4py out and build separately using uv/pip
+    - first build icon4py
+    - relocate
+    - build icon with spack
+    - everything is then in the squashfs image
+  - build from devshm
+- ICON4py and EXCLAIM merge CI
+  - trying to get the above working in the CI
+  - it is blocking the merge
+- Surprise OS upgrade tomorrow
+  - CSCS and EXCLAIM did not communicated with C2SM on time
+  - Currently this may or may not work
+- Planning Linard A100 and GH200 testing
+  1. Testing current operational software stack (v8+ICON) on Linard with A100
+  2. Testing new uenv with ICON on A100
+  3. Testing new uenv with ICON on GH200 on Linard / who to validate against CPU  ? on grace or x86
+- Kenda and C2SM and Santis
+  - MCH will probably make a proposal to run Kenda (Data assimilation) on Santis
+  - might also be used by groups at ETH, there might be more synergies in the future
+- Extract nvhpc version from test: maybe we just add it in the documentation
+- Will there me some training on building uenv : Mathier will talk with Ben.
+
 # 2026.05.18
 - Upgrading software stack and spack for ICON at MCH
   - new software stack of ICON in June based on spack 1.x
