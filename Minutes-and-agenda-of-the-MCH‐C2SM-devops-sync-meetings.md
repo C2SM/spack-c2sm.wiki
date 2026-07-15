@@ -1,3 +1,7 @@
+# 2026.07.15
+- sapck-c2sm `v1.1.1.0` released
+- `icon:26.7:v1` deployed
+
 # 2026.06.16
 - Validation of ICON with new uenv
    - Probtest not validating with new env, likely due to RBF
