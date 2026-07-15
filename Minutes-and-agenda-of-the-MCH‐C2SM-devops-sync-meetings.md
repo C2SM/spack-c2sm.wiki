@@ -2,8 +2,24 @@
 - sapck-c2sm `v1.1.1.0` released
 - `icon:26.7:v1` deployed
 - MCH can start with spack-c2sm and uenv above for gh200
+    - CSCS deploys for MCH on a100
 - [build & squash workflow](https://github.com/C2SM/squash-icon) advertised, will be used for coupled cases.
-- Probtest with ["representative" member selection](https://github.com/C2SM/Tasks-Support/issues/182) => feedback?
+- ensure MPI version is the same for icon4py and icon
+    - [ ] check actual requirement
+    - [ ] check what actually happens at build time
+- Non validating variables
+    - plot the cpu AND gpu spreads
+    - Probtest with ["representative" member selection](https://github.com/C2SM/Tasks-Support/issues/182) => feedback?
+    - "fix" by applying a factor to ill-behaved variables?
+- Tests on Balfrin and Santis red after the merge of `master` into `add_icon4py`
+    - regenerate references/tolerances
+- current `create_target_header` issue in `add_icon4py`
+    - overalapping case patterns
+    - currently being refactored
+- `mkexp` vs `make_runscripts` => unify?
+    - define strategy => need deeper look at mkexp + strategy of others
+    - potentially subsequent hackathon
+- "check points" => go into the details?
 
 # 2026.06.16
 - Validation of ICON with new uenv
