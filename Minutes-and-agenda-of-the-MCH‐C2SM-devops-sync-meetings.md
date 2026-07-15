@@ -1,6 +1,9 @@
 # 2026.07.15
 - sapck-c2sm `v1.1.1.0` released
 - `icon:26.7:v1` deployed
+- MCH can start with spack-c2sm and uenv above for gh200
+- [build & squash workflow](https://github.com/C2SM/squash-icon) advertised, will be used for coupled cases.
+- Probtest with ["representative" member selection](https://github.com/C2SM/Tasks-Support/issues/182) => feedback?
 
 # 2026.06.16
 - Validation of ICON with new uenv
