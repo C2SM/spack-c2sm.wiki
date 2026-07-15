@@ -19,7 +19,7 @@
 - `mkexp` vs `make_runscripts` => unify?
     - define strategy => need deeper look at mkexp + strategy of others
     - potentially subsequent hackathon
-- "Technical debt" for [CI](https://github.com/C2SM/Tasks-Support/issues/199) and [spack+uenv](https://github.com/C2SM/Tasks-Support/
+- "Technical debt" for [CI](https://github.com/C2SM/Tasks-Support/issues/199) and [spack+uenv](https://github.com/C2SM/Tasks-Support/issues/200)
 
 # 2026.06.16
 - Validation of ICON with new uenv
