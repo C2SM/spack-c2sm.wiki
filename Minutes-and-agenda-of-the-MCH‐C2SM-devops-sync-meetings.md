@@ -9,7 +9,7 @@
     - [ ] check what actually happens at build time
 - Non validating variables
     - plot the cpu AND gpu spreads
-    - Probtest with ["representative" member selection](https://github.com/C2SM/Tasks-Support/issues/182) => feedback?
+    - Probtest with ["representative" member selection](https://github.com/C2SM/Tasks-Support/issues/182)
     - "fix" by applying a factor to ill-behaved variables?
 - Tests on Balfrin and Santis red after the merge of `master` into `add_icon4py`
     - regenerate references/tolerances
