@@ -1,3 +1,18 @@
+# 2026.08.18
+- icon4py merge follow-up
+    - nightly CI for `+icon4py`
+        - Notification in case of failure? (contact Andreas Fink)
+    - ICON Gatekeeper from C2SM? => discuss internally
+    - ETH relevant cases
+- uenv for Balfrin
+    - Use this santis recipe as basis: https://github.com/C2SM/software-stack-recipes/tree/icon/26.7_v1/recipes/icon/26.7/gh200
+    - Xavier makes the offificial request to CSCS
+- release and patch tagging convention for spack-c2sm => use with current nvhpc issue on Balfrin
+    - PR from Daniel with updated convention / workflow
+- CSCS-CI on blafrin
+    - Sparsely running but mostly hanging.
+    - Need to make sure the support is more responsive when we move ICON CI from buildbot to CSCS-CI (add to MCH contract?)
+
 # 2026.07.15
 - sapck-c2sm `v1.1.1.0` released
 - `icon:26.7:v1` deployed
