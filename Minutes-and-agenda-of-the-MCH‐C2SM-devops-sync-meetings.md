@@ -1,3 +1,27 @@
+# 2026.10.01
+- new testing procedure for ICON 09/10
+    - merges to icon/icon now only require the gitlab tests, so only Levante
+    - push for more tests => MCH tests + C2SM.
+       - probably after 09/10
+    - adapt docuentation on testing ACC changes => launch corresponding tests
+    - nightly CI of icon/icon on Santis
+       - changes from icon-nwp should propagate with the OSR release
+       - bisect if red to identify faulty commit => generate the corresponding script
+- UENV for MCH (A100)
+    - uenv (equivalent to the one on santis `26.7:v1` without `cdo` and `nccl`) works as expected
+- ecrad bug
+    - since moving from arrays to pointers, failures on multinode configs for Clarissa and Chritian Z.
+    - As Christoph M. if he worked on it already.
+- follow-up again icon4py merge => nightly icon4py test done (when the permission is given to Mikael)
+- follow-up CSCS-CI on Balfrin + icontest user
+    - pending
+    - CSCS-CI now supposed to run on Linard
+    - service account => handover from Will to Mikael done. CSCS-CI runs on Santis with service account.
+    - icontest user => still needed for MCH. Xavier can connect as icontest ATM
+- ICON gatekeeper at C2SM??
+    - first at least join the MM gatekeepers channel
+    - name for tomorrow!
+
 # 2026.08.18
 - icon4py merge follow-up
     - nightly CI for `+icon4py`
