@@ -1,3 +1,16 @@
+# 2026.10.20
+- rights for Mikael to run nightly CI on icon-nwp master
+  Apparently, it's up to an icon-nwp to give Mikael rights to run the nightly CI on a protected branch. Selecting `master` from the web UI is not possible at the moment. Daniel talks to Ralf to know how to do it. Might need the gatekeeper permissions.
+- icon-nwp gatekeeper
+  concretly starting early next year, still might need permissions now (see above)
+- experiments on Levante
+    - We need to do make the experiments we want runable on Levante.
+    - Daniel has put the testing input data pull already there but Ralf does'nt want to use `make_runscripts` on the CI. Workaround at the moment (if the systematic tests include our experiments) would be to generate the runscript once and hardcode it in the repo.
+    - Running it once for getting the test coverage should be fine => Daniel tries to contact Ralf.
+- git URL change => spack recipe (Matthieu) + C2SM docs (Matthieu) + CSCS-CI settings (Mikael) + gitlab webhook
+- revive discussion on recipe inheritance => refactoring of official recipe
+- OSR => trigger tests manually on `master` before. Mikael sends instruction to Xavier to do it.
+
 # 2026.10.01
 - new testing procedure for ICON 09/10
     - merges to icon/icon now only require the gitlab tests, so only Levante
