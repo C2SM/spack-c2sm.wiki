@@ -1,3 +1,23 @@
+# 2026.11.17
+- Adding Santis button back to icon/icon MRs => visible even if not required
+    - Ready to be merged, Xavier approved ... but Sergey assigned himself.
+    - Final decision to be made at the all hands.
+- Our view on the move to icon single repo
+    - Make sure we align with NWP communuity view: [existing document](https://gitlab.dkrz.de/icon/icon-nwp/-/work_items/9479), maybe contribute.
+    - Ensure that all infrastructural changes are going trought the official procedure => submit a proposal, etc... This ensures all parties are involved from the beginning.
+    - Somewhat revert the philosophy => think upfront what should be tested and trigger corresponding optional tests.
+       - For both the developpers and gatekeepers
+       - Add in the guidelines
+       - Document procedure to launch.
+       - Enforcing can only happen if the assigned gatekeeper cares about the touched areas.
+    - Automatic change of the light color on Mattermost channel reflecting nightly CI status.
+    - Suggest to open the weekly gatekeepers meetingto whole community.
+    - Keep the procedure for ordering MRs using the Mattermost channel.
+    - Take care of the tone of discussion on MM and the MRs.
+    - Ensuring gatekeepers from the right community => requires a sync point, either human (weekly meeting with full scope) or technical/automatic.
+    - Agree on less status labels.
+    - Maybe coexistence of 2 procedures for MRs: label based for NWP, existing one for the rest. => Problematic for the open community.
+
 # 2026.10.20
 - rights for Mikael to run nightly CI on icon-nwp master
   Apparently, it's up to an icon-nwp to give Mikael rights to run the nightly CI on a protected branch. Selecting `master` from the web UI is not possible at the moment. Daniel talks to Ralf to know how to do it. Might need the gatekeeper permissions.
