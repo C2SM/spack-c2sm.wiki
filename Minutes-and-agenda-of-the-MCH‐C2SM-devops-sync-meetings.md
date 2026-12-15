@@ -1,3 +1,24 @@
+# 2026.12.15
+- CSCS-CI => Firecrest: Try to shorten the CI chain
+- nightly Santis tests
+    - cpu and gpu nightly
+    - icon4py on MR when dsyore touched (probably Levante)
+    - reference generation visible on MRs
+- maintainers of the official ICON spack recipe: Matthieu and Mikael
+    - upstreaming community-relevant parts
+    - adding build targets:
+        - debug: -o0, -mbounds, ...
+        - profiling: release + nvtx + ...
+        - release: default
+- spack in the uenv
+    - provide spack from the uenv
+    - provide the spack-c2sm recipes
+    - no need for cloning sapck-c2sm, nor spack
+- MCH building/running with a uenv replicating icon/26.7 on Santis => merged
+- refactor build scripts
+- EcRad issues
+- ICON test coverage
+
 # 2026.11.17
 - Adding Santis button back to icon/icon MRs => visible even if not required
     - Ready to be merged, Xavier approved ... but Sergey assigned himself.
